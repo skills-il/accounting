@@ -1,0 +1,105 @@
+{
+  "display_name": {
+    "he": "ערכת גיוס העובד הראשון",
+    "en": "First Employee Hiring Kit"
+  },
+  "display_description": {
+    "he": "אינו ייעוץ מס. מסמכי ההעסקה הם טיוטות שהמעסיק בודק. הסקיל עובר עם בעלי עסק (עוסק מורשה, עוסק פטור או חברה קטנה) על גיוס העובד הראשון לפי הסדר הנכון: תיק ניכויים ברשות המסים, תיק המעסיק בביטוח לאומי שנפתח אחריו אוטומטית, טופס 101 ותיאום מס, הודעה בכתב על תנאי העבודה, רישום שעות, הצטרפות לפנסיה עם כללי ההמתנה וקרן ברירת המחדל, והתלוש הראשון. מחשבון שרץ בלי אינטרנט נותן את העלות החודשית של המעסיק לפי המספרים שלכם (נסיעות שהן חובה, ביטוח לאומי, פנסיה, הפרשה להבראה והפיצויים שההפקדות לא מכסות) ובונה לוח שנה של 12 חודשים (טופס 102, הדיווח הפרטני לביטוח לאומי, 126, 106, הפקדות לפנסיה, הבראה ויום הולדת 18). מתי להשתמש: בשבועות שלפני שהעובד הראשון מתחיל ובחודש הראשון שלו. לא לחוזה עבודה מלא או להחלטה על סעיף 14 (israeli-employment-contracts), לשכר נטו או לשכר של עובדים קיימים (israeli-payroll-calculator), לרישום שעות (israeli-attendance-wage-checker), לסיום העסקה (israeli-employee-termination-pack), לשאלות של העובד עצמו, לפרילנסרים או קבלנים, לגיוס מועמדים או לעובדי משק בית.",
+    "en": "Not tax advice. Hiring documents are drafts for the employer to check. Walks an Israeli business owner (osek murshe, osek patur or a small company) through hiring a first employee in the right order: the Tax Authority deductions file, the Bituach Leumi employer file that follows automatically, Form 101 and tax coordination, the written notice of employment terms, the hours record, pension enrolment with the waiting-period and default-fund rules, and the first payslip. An offline calculator gives the employer's monthly cost on your own numbers (mandatory travel, Bituach Leumi, pension, a havraa provision and the severance the deposits do not cover) and builds a 12-month calendar (Forms 102, the per-employee BL report, 126, 106, pension deposits, havraa and an 18th birthday). Use it in the weeks before the first employee starts and through the first month. Not for a full employment contract or the Section 14 choice (israeli-employment-contracts), net pay or existing staff's payroll (israeli-payroll-calculator), hours records (israeli-attendance-wage-checker), letting an employee go (israeli-employee-termination-pack), employee-side questions, freelancers or contractors, recruiting, or household staff."
+  },
+  "tags": {
+    "he": [
+      "מעסיק חדש",
+      "תיק ניכויים",
+      "טופס 101",
+      "הודעה על תנאי עבודה",
+      "פנסיה חובה",
+      "עלות מעסיק"
+    ],
+    "en": [
+      "new-employer",
+      "deductions-file",
+      "form-101",
+      "notice-of-terms",
+      "mandatory-pension",
+      "employer-cost"
+    ]
+  },
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "accounting",
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "github-copilot",
+    "windsurf",
+    "opencode",
+    "codex",
+    "openclaw",
+    "antigravity",
+    "gemini-cli",
+    "grok-build",
+    "chatgpt",
+    "claude-ai",
+    "claude-desktop",
+    "manus",
+    "gemini-spark",
+    "grok"
+  ],
+  "openclaw": true,
+  "requires_filesystem": false,
+  "volatility": "legislative",
+  "authoritative_sources": [
+    {
+      "url": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+      "type": "regulator",
+      "language": "he"
+    },
+    {
+      "url": "https://www.btl.gov.il/Insurance/Maasik/MToshavYisrael/Pages/PtichatTik.aspx",
+      "type": "regulator",
+      "language": "he"
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc5329",
+      "type": "regulator",
+      "language": "he"
+    },
+    {
+      "url": "https://www.gov.il/he/service/itc4436",
+      "type": "regulator",
+      "language": "he"
+    },
+    {
+      "url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+      "type": "aggregator",
+      "language": "he"
+    },
+    {
+      "url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%93%D7%A2%D7%94_%D7%A2%D7%9C_%D7%AA%D7%A0%D7%90%D7%99_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94",
+      "type": "aggregator",
+      "language": "he"
+    },
+    {
+      "url": "https://www.btl.gov.il/Insurance/Maasik/Pages/personal100.aspx",
+      "type": "regulator",
+      "language": "he"
+    },
+    {
+      "url": "https://www.kolzchut.org.il/he/%D7%94%D7%97%D7%96%D7%A8_%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%A0%D7%A1%D7%99%D7%A2%D7%94",
+      "type": "aggregator",
+      "language": "he"
+    },
+    {
+      "url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+      "type": "aggregator",
+      "language": "he"
+    },
+    {
+      "url": "https://www.kolzchut.org.il/he/%D7%A9%D7%9B%D7%A8_%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D_%D7%9C%D7%A0%D7%95%D7%A2%D7%A8",
+      "type": "aggregator",
+      "language": "he"
+    }
+  ],
+  "domain_checklist_version": 2
+}

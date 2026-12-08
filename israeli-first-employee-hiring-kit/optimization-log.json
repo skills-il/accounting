@@ -1,0 +1,54 @@
+{
+  "cycles": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-08",
+      "eval_set": {
+        "file": "eval_queries.txt",
+        "positive": 22,
+        "negative": 13,
+        "edge": 6,
+        "split": "70/30 per section, random.Random(20261208).shuffle, first round(0.7*n) to train",
+        "train": ["P01", "P03", "P05", "P07", "P08", "P09", "P10", "P13", "P14", "P15", "P16", "P19", "P20", "P21", "P22", "N01", "N02", "N05", "N06", "N07", "N10", "N11", "N12", "N13", "E03", "E04", "E05", "E06"],
+        "holdout": ["P02", "P04", "P06", "P11", "P12", "P17", "P18", "N03", "N04", "N08", "N09", "E01", "E02"]
+      },
+      "before": {
+        "train": {"correct": 19, "total": 28, "rate": 0.679, "positive_rate": 1.0, "misses": ["N05 employee asking about unpaid pension deposits", "N06 freelancer instead of an employee", "N07 job ad and job boards", "N10 new employee filling the employer's form and tax coordination", "N11 withholding for a contractor on osek patur", "N12 interview questions and CV screening", "N13 monthly payslips for long-standing staff", "E04 employee or freelancer classification for a first hire", "E06 household cleaner"]},
+        "holdout": {"correct": 12, "total": 13, "rate": 0.923, "positive_rate": 1.0, "misses": ["N04 foreign caregiver employed by a family"]}
+      },
+      "after_training_refinement": {
+        "note": "Refined on training misses only. The holdout was scored once, blind, after the edit; no holdout result caused an edit, so the holdout figure stays blind. N04 now passes on 'household staff', a phrase added for training E06.",
+        "train": {"correct": 28, "total": 28, "rate": 1.0},
+        "holdout": {"correct": 13, "total": 13, "rate": 1.0}
+      },
+      "exclusion_phrases": {
+        "N01": "a full contract (israeli-employment-contracts)",
+        "N02": "net pay (israeli-payroll-calculator)",
+        "N03": "firing (israeli-employee-termination-pack)",
+        "N04": "household staff",
+        "N05": "employee-side questions",
+        "N06": "freelancers or contractors",
+        "N07": "recruiting",
+        "N08": "hours records (israeli-attendance-wage-checker)",
+        "N09": "the Section 14 choice (israeli-employment-contracts)",
+        "N10": "employee-side questions",
+        "N11": "freelancers or contractors",
+        "N12": "recruiting",
+        "N13": "existing staff's payroll (israeli-payroll-calculator)",
+        "E04": "freelancers or contractors",
+        "E06": "household staff"
+      },
+      "changes": [
+        "Boundary added in EN, HE and display_description: existing staff's payroll (under israeli-payroll-calculator), employee-side questions, freelancers or contractors, recruiting, and household staff.",
+        "'letting someone go' shortened to 'firing' / 'לפיטורים' in the frontmatter (display_description keeps the longer wording).",
+        "Length paid for by dropping the why-sentence ('Month-one misses become pension and payslip claims'), the form list inside the calendar parenthesis (now 'a 12-month report and deposit calendar'), 'offline', and compressing the pension clause to '(waiting period, default fund)'. Legal opening clause and the israeli-employment-contracts / israeli-payroll-calculator clauses kept. Final raw quoted length: EN 937 (was 944), HE 830 (was 836)."
+      ],
+      "lessons": [
+        "Every training miss was a negative that shares the hiring vocabulary (pension, payslip, employer file, the form an employee fills). Positives were never the problem; the boundary was.",
+        "The original boundary named only sibling skills. The neighbours that have no slug in the description (employee side, contractors, recruiting, household employers) were the ones that leaked.",
+        "'household staff' covers the foreign caregiver as well as a home cleaner, so the caregiver negative passed in the holdout without naming foreign-caregiver-payroll, which the 950 cap could not afford.",
+        "The EN cap was nearly spent before the edit (944); the why-sentence and the form numbers in the calendar carried the least routing value and were the cheapest cuts."
+      ]
+    }
+  ]
+}

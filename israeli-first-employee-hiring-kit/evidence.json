@@ -1,0 +1,1384 @@
+{
+ "skill_slug": "israeli-first-employee-hiring-kit",
+ "schemaVersion": "1.0",
+ "generated_at": "2026-12-08",
+ "claims": [
+  {
+   "id": "tik-nikuyim-required",
+   "claim": "A new employer must open a deductions file (tik nikuyim) with the Income Tax authority",
+   "claim_type": "law",
+   "source_url": "https://www.btl.gov.il/Insurance/Maasik/MToshavYisrael/Pages/PtichatTik.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "מעסיק חדש המעסיק עובד/ים חייב לפתוח תיק ניכויים במס הכנסה.",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-file-automatic",
+   "claim": "Bituach Leumi receives the deductions file number from Income Tax and opens the employer file automatically",
+   "claim_type": "law",
+   "source_url": "https://www.btl.gov.il/Insurance/Maasik/MToshavYisrael/Pages/PtichatTik.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "ביטוח לאומי מקבל את המידע על פתיחת התיק ומספרו ממס הכנסה, ופותח תיק למעסיק החדש אוטומטית גם בביטוח הלאומי.",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-mail-notice",
+   "claim": "After opening, BL sends a notice of the file opening with the employee count and contribution rate, and a questionnaire to complete and return",
+   "claim_type": "law",
+   "source_url": "https://www.btl.gov.il/Insurance/Maasik/MToshavYisrael/Pages/PtichatTik.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "הודעה על פתיחת תיק, מספר העובדים שעליהם דיווח ושיעור דמי הביטוח שעליו לשלם עבורם. שאלון להשלמת פרטים, שאותו צריך המעסיק למלא ולשלוח חזרה לסניף המטפל בדואר או בפקס.",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-mail-102",
+   "claim": "The new-employer mail pack from BL includes the Form 102 report used to pay monthly",
+   "claim_type": "form-number",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%99%D7%95%D7%95%D7%97_%D7%95%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%9C%D7%90%D7%95%D7%9E%D7%99_%D7%A2%D7%9C-%D7%99%D7%93%D7%99_%D7%94%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%A2%D7%91%D7%95%D7%A8_%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D_%D7%95%D7%9E%D7%A7%D7%91%D7%9C%D7%99_%D7%A4%D7%A0%D7%A1%D7%99%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "טופס דין וחשבון על העסקת עובדים (טופס 102), שאותו עליו למלא ולשלם באמצעותו את דמי הביטוח מדי חודש.",
+   "confidence": "high"
+  },
+  {
+   "id": "form-5329",
+   "claim": "Form 5329 lets individuals open a self-employed file or a deductions file",
+   "claim_type": "form-number",
+   "source_url": "https://www.gov.il/he/service/itc5329",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "שירות זה מאפשר ליחידים שמעוניינים לפתוח תיק עצמאי או תיק ניכויים או השכרת נכס ועוד, להגיש דו\\\"ח פרטים אישיים והצהרה על הכנסות.",
+   "confidence": "high"
+  },
+  {
+   "id": "form-4436",
+   "claim": "Form 4436 opens an income tax and/or deductions file for a corporation such as a private company",
+   "claim_type": "form-number",
+   "source_url": "https://www.gov.il/he/service/itc4436",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "פתיחת תיק לתאגיד במס הכנסה ו/או ניכויים (טופס 4436)",
+   "confidence": "high"
+  },
+  {
+   "id": "form-4436-online",
+   "claim": "Online filing of Form 4436 is only for private business entities, through a representative linked to SHAAM",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/he/service/itc4436",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "באופן מקוון - רק לישויות פרטיות ועסקיות בלבד (כגון, חברה פרטית): על ידי מייצג המקושר לשירות עיבודים ממוכנים (שע\\\"מ) עבור מס הכנסה, ניכויים ומע\\\"מ.",
+   "confidence": "high"
+  },
+  {
+   "id": "osek-deductions-section",
+   "claim": "To open a deductions file you fill the relevant section in the self-employed or corporation file-opening form; BL registration follows automatically",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A4%D7%AA%D7%99%D7%97%D7%AA_%D7%AA%D7%99%D7%A7_%D7%A2%D7%95%D7%A1%D7%A7_%D7%91%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "לצורך פתיחת תיק ניכויים, יש למלא את הסעיף המתאים בטופס הרלוונטי (טופס פתיחת תיק עבור עצמאי או טופס פתיחת תיק עבור תאגיד).",
+   "confidence": "high"
+  },
+  {
+   "id": "f101-7-days",
+   "claim": "Form 101 is due within 7 days of starting work or on the first salary, whichever is earlier, and each 1 January, and within 7 days of a change",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%98%D7%95%D7%A4%D7%A1_101",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "בתוך 7 ימים מהיום שהעובדים התחילו לעבוד אצל המעסיק או ביום שקיבלו את המשכורת הראשונה, לפי התאריך המוקדם יותר.",
+   "confidence": "high"
+  },
+  {
+   "id": "f101-jan",
+   "claim": "Form 101 is refiled at the start of each tax year, 1 January",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%98%D7%95%D7%A4%D7%A1_101",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "בתחילת כל שנת מס (ב-1 בינואר בכל שנה).",
+   "confidence": "high"
+  },
+  {
+   "id": "f101-name",
+   "claim": "Form 101 is the employee card and request for relief and tax coordination by the employer",
+   "claim_type": "form-number",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%98%D7%95%D7%A4%D7%A1_101",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "טופס 101 (\"כרטיס עובד ובקשה להקלה ולתיאום מס על-ידי המעביד\")",
+   "confidence": "high"
+  },
+  {
+   "id": "tium-47",
+   "claim": "Without tax coordination, an employee with several income sources pays tax at the maximum rate of 47%",
+   "claim_type": "percentage",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%99%D7%90%D7%95%D7%9D_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "מי שלא יערכו תיאום מס ישלמו מס הכנסה בשיעור המירבי (47%) על הכנסותיהם.",
+   "confidence": "high"
+  },
+  {
+   "id": "tium-116",
+   "claim": "Tax coordination can be done online or with Form 116 to the assessing officer",
+   "claim_type": "form-number",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%99%D7%90%D7%95%D7%9D_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "בקשה להקלה ולתיאום בחישוב ניכויי המס (טופס 116)",
+   "confidence": "high"
+  },
+  {
+   "id": "tium-no-retro",
+   "claim": "Tax coordination cannot be done for a tax year after it ends; overpaid tax can be reclaimed up to 6 years back",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%99%D7%90%D7%95%D7%9D_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "אחרי ששנת המס הסתיימה אין אפשרות לערוך תיאום מס לאותה שנה, אך מי ששילמו מס בשיעור גבוה מזה שהיו אמורים לשלם יכולים להגיש בקשה להחזר מס עבור עד 6 שנים אחורה.",
+   "confidence": "high"
+  },
+  {
+   "id": "notice-30-days",
+   "claim": "Written notice of employment terms is due no later than 30 days from the start of work",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%93%D7%A2%D7%94_%D7%A2%D7%9C_%D7%AA%D7%A0%D7%90%D7%99_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "כל מעסיק מחויב למסור לעובד, לא יאוחר מ-30 ימים מהיום שהעובד התחיל לעבוד אצלו, הודעה בכתב המפרטת את תנאי העבודה",
+   "confidence": "high"
+  },
+  {
+   "id": "notice-youth-7",
+   "claim": "For a minor (under 18) the notice is due within 7 days of the start",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%93%D7%A2%D7%94_%D7%A2%D7%9C_%D7%AA%D7%A0%D7%90%D7%99_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "לנער (מי שטרם מלאו לו 18) חובה למסור את ההודעה על תנאי העבודה עד 7 ימים מיום תחילת העסקה.",
+   "confidence": "high"
+  },
+  {
+   "id": "notice-fields",
+   "claim": "Mandatory notice fields: identities, start date and term, role, direct supervisor, total wage and pay dates, wage basis, workday or workweek length, weekly rest day, social-benefit payments and the bodies receiving them",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%93%D7%A2%D7%94_%D7%A2%D7%9C_%D7%AA%D7%A0%D7%90%D7%99_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "זהות המעסיק וזהות העובד. תאריך תחילת העבודה. אם חוזה העבודה הוא לתקופה קצובה, תצוין תקופת העבודה; אם חוזה העבודה הוא לתקופה לא קצובה, יציין זאת המעסיק. תיאור עיקרי התפקיד של העובד. ציון שמו או תואר תפקידו של ממונה ישיר על העובד.",
+   "confidence": "high"
+  },
+  {
+   "id": "notice-fields-2",
+   "claim": "Further notice fields: wage basis, length of workday/week, weekly rest day, social benefit payments and receiving bodies",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%93%D7%A2%D7%94_%D7%A2%D7%9C_%D7%AA%D7%A0%D7%90%D7%99_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "אורכו של יום העבודה הרגיל שבו עובד העובד, או שבוע העבודה הרגיל של העובד. יום המנוחה השבועי של העובד.",
+   "confidence": "high"
+  },
+  {
+   "id": "notice-change-30",
+   "claim": "A change in terms requires a notice within 30 days, 7 days for a minor",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%93%D7%A2%D7%94_%D7%A2%D7%9C_%D7%AA%D7%A0%D7%90%D7%99_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "על המעסיק למסור לעובד הודעה על כך בתוך 30 יום, ואם העובד הוא נער - בתוך 7 ימים.",
+   "confidence": "high"
+  },
+  {
+   "id": "notice-contract-replaces",
+   "claim": "A signed contract containing all the details can replace the notice",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%93%D7%A2%D7%94_%D7%A2%D7%9C_%D7%AA%D7%A0%D7%90%D7%99_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "אם כל הפרטים האמורים מופיעים בחוזה העבודה שנחתם עם העובד/ת, אז החוזה יכול לבוא במקום ההודעה כאמור",
+   "confidence": "high"
+  },
+  {
+   "id": "notice-15000",
+   "claim": "Knowing breach can bring exemplary damages of up to 15,000 NIS",
+   "claim_type": "currency",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%93%D7%A2%D7%94_%D7%A2%D7%9C_%D7%AA%D7%A0%D7%90%D7%99_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "הוא רשאי לפסוק לעובד פיצויים לדוגמה בסכום של עד 15,000 ₪",
+   "confidence": "high"
+  },
+  {
+   "id": "notice-form",
+   "claim": "The Labor Ministry model notice form lists 10 sections, ending with the collective agreement union, and states it is not an employment agreement",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/generalpage/work-rights-working-conditions-notification/he/workers-rights_admission-to-work_work-rights-working-conditions-notification_Hodaa-Pirot.pdf",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "הודעה זו אינה הסכם עבודה",
+   "confidence": "high"
+  },
+  {
+   "id": "pension-rates",
+   "claim": "From January 2017 salaries pension deposits are 18.5%: 6% employee, 6.5% employer to benefits and 6% employer to severance",
+   "claim_type": "percentage",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "החל ממשכורת ינואר 2017, שיעור ההפרשות הוא 18.5% מהשכר, מתוכם 6% על חשבון העובד והיתר (12.5%) על חשבון המעסיק (6.5% הפרשות מעסיק לרכיב תגמולים ו-6% הפרשות מעסיק לרכיב פיצויים).",
+   "confidence": "high"
+  },
+  {
+   "id": "pension-avg-wage",
+   "claim": "Deposits are computed on the base gross wage or the national average wage (13,769 NIS in 2026), whichever is lower, unless a higher base was agreed",
+   "claim_type": "currency",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "מתוך השכר הממוצע במשק (13,769 ₪ נכון ל-2026), לפי הנמוך מבין השניים. אולם אם בהסכם העבודה שחל על העובד נקבע שההפרשות יחושבו מתוך שכר גבוה יותר, ינהגו לפי מה שקבוע בהסכם העבודה.",
+   "confidence": "high"
+  },
+  {
+   "id": "pension-wait-6",
+   "claim": "An employee with no active pension is entitled only after 6 months from the start",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "אם לעובד לא היה ביטוח פנסיוני לפני תחילת ההעסקה, זכות זו תוענק לו לאחר 6 חודשים מתחילת ההעסקה.",
+   "confidence": "high"
+  },
+  {
+   "id": "pension-prior-day1",
+   "claim": "An employee with prior pension is covered from day one, with money transferred after 3 months of work or at the end of the tax year, whichever is earlier, retroactive to the start",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "אם לעובד היה ביטוח פנסיוני לפני תחילת ההעסקה, הוא יהיה זכאי לביטוח פנסיוני של המעסיק החדש מיומו הראשון להעסקה, כאשר הכספים בפועל יופרשו כעבור 3 חודשי עבודה (או עם סיום שנת המס - לפי המוקדם מביניהם), כולל הפרשות רטרואקטיביות מתחילת ההעסקה.",
+   "confidence": "high"
+  },
+  {
+   "id": "pension-gap-5-months",
+   "claim": "A regional court treated a worker whose deposits stopped more than 5 months before the start as uninsured (6-month wait); not settled law",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "נחשב לעובד שאינו מבוטח, שכן במועד תחילת עבודתו יש לו אמנם חיסכון פנסיוני אך הוא חסר כיסוי ביטוחי, ולכן יהיה זכאי לביטוח פנסיוני ממעסיקו רק כעבור 6 חודשים מתחילת העסקתו במקום העבודה.",
+   "confidence": "high"
+  },
+  {
+   "id": "pension-gap-5-months-b",
+   "claim": "Deposits stopped for more than 5 months",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "הופסקו למשך יותר מ-5 חודשים לפני שהתחיל לעבוד",
+   "confidence": "high"
+  },
+  {
+   "id": "pension-age",
+   "claim": "Eligibility age is 20 for a woman and 21 for a man; work before that age counts toward the 6-month wait",
+   "claim_type": "threshold",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "עובדים שהחלו לעבוד לפני גיל הזכאות (20 לעובדת ו-21 לעובד), תקופת העבודה שלפני הגעתם לגיל המזכה תילקח בחשבון לצורך חישוב תקופת ההמתנה של 6 חודשים.",
+   "confidence": "high"
+  },
+  {
+   "id": "pension-833",
+   "claim": "Employer may top up severance to 8.33% and must notify the fund in writing with a copy to the employee to apply the severance exemption to it",
+   "claim_type": "percentage",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "במקרה שהמעסיק מעוניין להחיל גם על השלמת הפיצויים את הפטור מתשלום פיצויי פיטורים, כלומר להפריש מדי חודש 8.33% מהשכר לרכיב הפיצויים, עליו להודיע על כך בכתב לקופה עם העתק לעובד כי בחר לעשות כן.",
+   "confidence": "high"
+  },
+  {
+   "id": "pension-75",
+   "claim": "If disability cover needs more, total employer benefits plus disability cost may not exceed 7.5%",
+   "claim_type": "percentage",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "סך כל העלויות למעסיק בגין רכישת אובדן כושר עבודה והפרשות המעסיק לדמי תגמולים, לא יעלו בכל מקרה על 7.5% מהשכר.",
+   "confidence": "high"
+  },
+  {
+   "id": "pension-example",
+   "claim": "Kolzchut worked example: start 01.03.2026 without prior pension gives entitlement from 01.09.2026, paid in October 2026",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "הוא יהיה זכאי לביטוח פנסיוני רק כעבור 6 חודשים מתחילת העסקתו של העובד, כלומר החל מה-01.09.2026 (כאשר הסכום יועבר בפועל על-ידי המעסיק בחודש אוקטובר 2026).",
+   "confidence": "high"
+  },
+  {
+   "id": "default-fund",
+   "claim": "A new employee who does not name a pension body must be insured in one of the default funds that won the Finance Ministry tender",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A7%D7%A8%D7%A0%D7%95%D7%AA_%D7%A4%D7%A0%D7%A1%D7%99%D7%94_%D7%A0%D7%91%D7%97%D7%A8%D7%95%D7%AA_%28%D7%A7%D7%A8%D7%A0%D7%95%D7%AA_%D7%91%D7%A8%D7%99%D7%A8%D7%AA_%D7%9E%D7%97%D7%93%D7%9C%29",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "מעסיק הקולט עובד חדש, והעובד לא הודיע לו אצל איזה גוף מבטח הוא מעוניין לנהל את הביטוח הפנסיוני שלו, חייב לבטח את העובד באחת מקרנות ברירת המחדל הנבחרות שזכו במכרז של משרד האוצר",
+   "confidence": "high"
+  },
+  {
+   "id": "default-fund-terms",
+   "claim": "Default funds commit to low management fees fixed for at least 10 years and join without a medical questionnaire",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A7%D7%A8%D7%A0%D7%95%D7%AA_%D7%A4%D7%A0%D7%A1%D7%99%D7%94_%D7%A0%D7%91%D7%97%D7%A8%D7%95%D7%AA_%28%D7%A7%D7%A8%D7%A0%D7%95%D7%AA_%D7%91%D7%A8%D7%99%D7%A8%D7%AA_%D7%9E%D7%97%D7%93%D7%9C%29",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "הקרנות הנבחרות מתחייבות לאפשר לעובד ליהנות מדמי ניהול נמוכים, שיישארו קבועים במשך 10 שנים לפחות.",
+   "confidence": "high"
+  },
+  {
+   "id": "default-fund-own-tender",
+   "claim": "An employer may run its own competitive tender to pick a default fund, valid for at most 5 years, and must tell each new employee",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%91%D7%97%D7%99%D7%A8%D7%AA_%D7%A7%D7%95%D7%A4%D7%AA_%D7%91%D7%A8%D7%99%D7%A8%D7%AA_%D7%9E%D7%97%D7%93%D7%9C_%D7%9C%D7%A4%D7%A0%D7%A1%D7%99%D7%94_%D7%90%D7%95_%D7%9C%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA_%D7%A2%D7%9C_%D7%99%D7%93%D7%99_%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%90%D7%95_%D7%90%D7%A8%D7%92%D7%95%D7%9F_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "בחירת הגוף הפנסיוני או קרן ההשתלמות תהיה תקפה לכל היותר במשך 5 שנים",
+   "confidence": "high"
+  },
+  {
+   "id": "birur-duty",
+   "claim": "The employer must ask a new employee, orally or in writing, whether a prior pension arrangement exists, and document it",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%94_%D7%A2%D7%9C_%D7%94%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%9C%D7%A2%D7%A8%D7%95%D7%9A_%D7%91%D7%99%D7%A8%D7%95%D7%A8_%D7%A2%D7%9D_%D7%A2%D7%95%D7%91%D7%93_%D7%97%D7%93%D7%A9_%D7%91%D7%93%D7%91%D7%A8_%D7%A7%D7%99%D7%95%D7%9E%D7%95_%D7%A9%D7%9C_%D7%94%D7%A1%D7%93%D7%A8_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%A7%D7%95%D7%93%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "על המעסיק חלה חובה לערוך בירור עם עובד חדש, בין בעל פה ובין בכתב, בדבר קיומו של הסדר פנסיוני קודם ולתעדו.",
+   "confidence": "high"
+  },
+  {
+   "id": "deposit-deadline",
+   "claim": "Deposits are due by the earlier of 7 business days from payday or 15 days from the end of the month the wage is for",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A2%D7%91%D7%A8%D7%AA_%D7%9B%D7%A1%D7%A4%D7%99%D7%9D_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%95%D7%9C%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA_%D7%A2%D7%9C_%D7%99%D7%93%D7%99_%D7%94%D7%9E%D7%A2%D7%A1%D7%99%D7%A7",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "שבעה ימי עסקים מיום תשלום המשכורת החודשית לעובד. חמישה עשר ימים מתום החודש שבעדו על המעסיק לשלם את המשכורת לעובד.",
+   "confidence": "high"
+  },
+  {
+   "id": "deposit-interest-16",
+   "claim": "Late deposits carry interest from the 16th of the following month",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A2%D7%91%D7%A8%D7%AA_%D7%9B%D7%A1%D7%A4%D7%99%D7%9D_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%95%D7%9C%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA_%D7%A2%D7%9C_%D7%99%D7%93%D7%99_%D7%94%D7%9E%D7%A2%D7%A1%D7%99%D7%A7",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "החל מהיום 16 בחודש העוקב לחודש העבודה שבעדו נדרשה הפקדת התשלומים",
+   "confidence": "high"
+  },
+  {
+   "id": "mimshak-all",
+   "claim": "Online uniform reporting to the fund applies to all employers from 01.02.2025, including fewer than 3 employees",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%99%D7%95%D7%95%D7%97_%D7%9E%D7%A7%D7%95%D7%95%D7%9F_%D7%A9%D7%9C_%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%A2%D7%9C_%D7%94%D7%A4%D7%A7%D7%93%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA_%D7%95%D7%9C%D7%A7%D7%95%D7%A4%D7%AA_%D7%92%D7%9E%D7%9C",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "מי שמעסיק פחות מ-3 עובדים - החל מ-01.02.2025.",
+   "confidence": "high"
+  },
+  {
+   "id": "mimshak-5-exempt",
+   "claim": "An employer of up to 5 employees is exempt from reporting deposit details at deposit time only if ALL four conditions hold",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%99%D7%95%D7%95%D7%97_%D7%9E%D7%A7%D7%95%D7%95%D7%9F_%D7%A9%D7%9C_%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%A2%D7%9C_%D7%94%D7%A4%D7%A7%D7%93%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA_%D7%95%D7%9C%D7%A7%D7%95%D7%A4%D7%AA_%D7%92%D7%9E%D7%9C",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "חובת הדיווח על פרטי ההפקדה של העובד במועד הפקדת תשלומים לקופת גמל, לביטוח פנסיוני או לקרן השתלמות לא תחול על מי שמעסיק עד 5 עובדים ומתקיימים לגביו כל התנאים הבאים:",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-band-2026",
+   "claim": "BL reduced band to 7,703 NIS and maximum insurable 51,910 NIS, from 01.01.2026",
+   "claim_type": "currency",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "מחלק השכר שעד מדרגת גביה מופחתת (שיעור מופחת) - 7,703 ש\"ח (החל ב- 01.01.2026)",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-max-2026",
+   "claim": "Maximum insurable monthly income 51,910 NIS from 01.01.2026",
+   "claim_type": "currency",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "מחלק השכר שמעל מדרגת גביה מופחתת ועד ההכנסה המרבית החייבת בדמי ביטוח (שיעור מלא) - 51,910 ש\"ח (החל ב- 01.01.2026)",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-standard-reduced",
+   "claim": "Standard employee 18 to retirement: reduced band total 8.78%, employee 4.27%, employer 4.51%",
+   "claim_type": "percentage",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "4.51% (החל ב- 01.01.2025) 4.27% (החל ב- 01.01.2025) 8.78% (החל ב- 01.01.2025)",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-standard-full",
+   "claim": "Standard employee: full band total 19.77%, employee 12.17%, employer 7.6%",
+   "claim_type": "percentage",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "19.77% (החל ב- 01.02.2025) 12.17% (החל ב- 01.02.2025) 7.6% (החל ב- 01.01.2019)",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-employee-split",
+   "claim": "Employee reduced 4.27% = 1.04% NI + 3.23% health; full 12.17% = 7% NI + 5.17% health",
+   "claim_type": "percentage",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%9C%D7%90%D7%95%D7%9E%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93_%D7%A9%D7%9B%D7%99%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "הניכוי משכר העובד לדמי ביטוח לאומי ודמי ביטוח בריאות הוא בשיעור 4.27% לפי החלוקה הבאה: דמי ביטוח לאומי בשיעור 1.04% דמי ביטוח בריאות בשיעור 3.23%",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-employee-split-full",
+   "claim": "Full band: 7.00% NI + 5.17% health = 12.17%",
+   "claim_type": "percentage",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%9C%D7%90%D7%95%D7%9E%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93_%D7%A9%D7%9B%D7%99%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "יהיה בשיעור 12.17% לפי החלוקה הבאה: דמי ביטוח לאומי בשיעור 7.00% דמי ביטוח בריאות בשיעור 5.17% (החל מפברואר 2025)",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-employer-kz",
+   "claim": "Employer pays 4.51% up to 7,703 and 7.6% above it up to 51,910",
+   "claim_type": "percentage",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%9C%D7%90%D7%95%D7%9E%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93_%D7%A9%D7%9B%D7%99%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "על חלק השכר שעד 7,703 ₪ המעסיק ישלם 4.51% מגובה השכר של העובד. על חלק השכר שמעל 7,703 ₪ ועד 51,910 ₪, ישלם המעסיק 7.6% מגובה השכר.",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-under18",
+   "claim": "Under 18: employer only, 0.61% reduced and 2.12% full",
+   "claim_type": "percentage",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "מי שטרם מלאו לו 18 שנה 0.61% (החל ב- 01.01.2025) -- 0.61% (החל ב- 01.01.2025) 2.12% (החל ב- 01.01.2019) -- 2.12% (החל ב- 01.01.2019)",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-oldage",
+   "claim": "Old-age pension recipients: employer only 0.61% / 2.12%",
+   "claim_type": "percentage",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "נשים וגברים המקבלים קצבת אזרח ותיק 0.61% (החל ב- 01.01.2025) -- 0.61% (החל ב- 01.01.2025) 2.12% (החל ב- 01.01.2021) -- 2.12% (החל ב- 01.01.2021)",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-67-70",
+   "claim": "Age 67 to 70 not receiving old-age pension: employee 3.93/10.03, employer 4.13/6.96",
+   "claim_type": "percentage",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "נשים וגברים בין גיל 67 לגיל 70 שאינם מקבלים קצבת אזרח ותיק 8.06% (החל ב- 01.01.2025) 3.93% (החל ב- 01.01.2025) 4.13% (החל ב- 01.01.2025) 16.99% (החל ב- 01.02.2025) 10.03% (החל ב- 01.02.2025) 6.96% (החל ב- 01.01.2021)",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-woman-ret",
+   "claim": "Woman between her retirement age and the male retirement age, not receiving old-age pension: employee 3.95/10.24, employer 4.17/7.12",
+   "claim_type": "percentage",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "שאינה מקבלת קצבת אזרח ותיק 8.12% (החל ב- 01.01.2025) 3.95% (החל ב- 01.01.2025) 4.17% (החל ב- 01.01.2025) 17.36% (החל ב- 01.02.2025) 10.24% (החל ב- 01.02.2025) 7.12% (החל ב- 01.01.2021)",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-disability",
+   "claim": "Recipients of work-injury or general disability pension with annual BL approval: employee 3.23/5.17, employer 0.61/2.12",
+   "claim_type": "percentage",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "מקבלי קצבת נכות מעבודה או נכות כללית ויש להם אישור שנתי מהביטוח הלאומי 3.84% (החל ב- 01.01.2025) 3.23% (החל ב- 01.01.2025) 0.61% (החל ב- 01.01.2025) 7.29% (החל ב- 01.02.2025) 5.17% (החל ב- 01.02.2025) 2.12% (החל ב- 01.01.2019)",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-retirement-ages",
+   "claim": "Retirement age is 67 for men and 62 to 65 for women by birth date",
+   "claim_type": "threshold",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "גיל הפרישה לגברים הוא 67 ולנשים 62-65 בהתאם לתאריך לידתן.",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-index-jan",
+   "claim": "The maximum insurable income is updated every January by the index",
+   "claim_type": "date",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "ההכנסה המרבית מתעדכנת לפי עליית שיעור המדד בינואר כל שנה.",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-social-exempt",
+   "claim": "Employer social deposits up to the Income Tax Ordinance ceiling are exempt from BL; above it they are imputed",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%9C%D7%90%D7%95%D7%9E%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93_%D7%A9%D7%9B%D7%99%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "הפרשות סוציאליות - הפרשות המעסיק לקרן השתלמות, קופת גמל, ביטוח פנסיוני ופיצויים עד לתקרה שנקבעה בפקודת מס הכנסה פטורות מתשלום דמי ביטוח לאומי. הפרשות המעסיק מעבר לתקרה חייבות בזקיפת שווי.",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-15th",
+   "claim": "BL contributions for a month are reported and paid by the 15th of the next month",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%99%D7%95%D7%95%D7%97_%D7%95%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%9C%D7%90%D7%95%D7%9E%D7%99_%D7%A2%D7%9C-%D7%99%D7%93%D7%99_%D7%94%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%A2%D7%91%D7%95%D7%A8_%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D_%D7%95%D7%9E%D7%A7%D7%91%D7%9C%D7%99_%D7%A4%D7%A0%D7%A1%D7%99%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "מועד הדיווח והתשלום של דמי הביטוח עבור עובדים ומקבלי פנסיה תושבי ישראל חל ב-15 בכל חודש לגבי החודש שקדם לו.",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-40-days",
+   "claim": "Withheld BL not transferred within 40 days of the statutory payday is a criminal offence",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%99%D7%95%D7%95%D7%97_%D7%95%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%9C%D7%90%D7%95%D7%9E%D7%99_%D7%A2%D7%9C-%D7%99%D7%93%D7%99_%D7%94%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%A2%D7%91%D7%95%D7%A8_%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D_%D7%95%D7%9E%D7%A7%D7%91%D7%9C%D7%99_%D7%A4%D7%A0%D7%A1%D7%99%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "ולא העבירם למוסד לביטוח לאומי תוך 40 יום מהמועד שבו היה צריך לשלם את השכר לפי החוק, עובר עבירה פלילית",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-126-semi",
+   "claim": "Form 126 to BL: by 18 July for January to June, by 18 January for the previous year, and by 30 April the final annual report",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%99%D7%95%D7%95%D7%97_%D7%95%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%9C%D7%90%D7%95%D7%9E%D7%99_%D7%A2%D7%9C-%D7%99%D7%93%D7%99_%D7%94%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%A2%D7%91%D7%95%D7%A8_%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D_%D7%95%D7%9E%D7%A7%D7%91%D7%9C%D7%99_%D7%A4%D7%A0%D7%A1%D7%99%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "עד ה-18 ביולי בכל שנה - עבור החודשים ינואר עד יוני של אותה שנה. עד ה-18 בינואר בכל שנה - עבור החודשים ינואר עד דצמבר של השנה שקדמה לה. עד ה-30 באפריל בכל שנה - לגבי שנת המס שקדמה לה.",
+   "confidence": "high"
+  },
+  {
+   "id": "bl-102-online",
+   "claim": "BL Form 102 is reported and paid on the BL payments site, by card or bank transfer",
+   "claim_type": "form-number",
+   "source_url": "https://www.gov.il/he/service/socialsecuritypaymentforemployees",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "יש למלא טופס 102 באתר התשלומים, על העובדים או מקבלי הפנסיה, ולשלם בכרטיס אשראי או בהעברה בנקאית.",
+   "confidence": "high"
+  },
+  {
+   "id": "ita-freq",
+   "claim": "Withholding report frequency depends on tax in the determining year: over 100,000 NIS monthly, up to 100,000 bi-monthly, zero every 6 months",
+   "claim_type": "threshold",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%91%D7%9E%D7%A7%D7%95%D7%A8_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99_%D7%94%D7%A2%D7%A1%D7%A7_%D7%95%D7%94%D7%A2%D7%91%D7%A8%D7%AA%D7%95_%D7%9C%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%28%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%A0%D7%99%D7%9B%D7%95%D7%99%D7%99%D7%9D%29",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "אם סכום המס בשנה הקובעת עולה על 100,000 ₪ יש לדווח ולשלם אחת לחודש",
+   "confidence": "high"
+  },
+  {
+   "id": "ita-freq-b",
+   "claim": "Up to 100,000 NIS: report every two months",
+   "claim_type": "threshold",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%91%D7%9E%D7%A7%D7%95%D7%A8_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99_%D7%94%D7%A2%D7%A1%D7%A7_%D7%95%D7%94%D7%A2%D7%91%D7%A8%D7%AA%D7%95_%D7%9C%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%28%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%A0%D7%99%D7%9B%D7%95%D7%99%D7%99%D7%9D%29",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "אם סכום המס בשנה הקובעת הוא עד 100,000 ₪ יש לדווח ולשלם אחת לחודשיים",
+   "confidence": "high"
+  },
+  {
+   "id": "ita-15-19",
+   "claim": "Withheld tax is paid by the 15th after the reporting period, or the 19th when paid on the Tax Authority site",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%91%D7%9E%D7%A7%D7%95%D7%A8_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99_%D7%94%D7%A2%D7%A1%D7%A7_%D7%95%D7%94%D7%A2%D7%91%D7%A8%D7%AA%D7%95_%D7%9C%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%28%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%A0%D7%99%D7%9B%D7%95%D7%99%D7%99%D7%9D%29",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "מעסיק חייב להעביר את המס במקור שניכה משכר העובדים אל רשויות מס הכנסה עד ה-15 בחודש שלאחר תום תקופת הדיווח.",
+   "confidence": "high"
+  },
+  {
+   "id": "ita-19",
+   "claim": "Online payment possible until the 19th",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%91%D7%9E%D7%A7%D7%95%D7%A8_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99_%D7%94%D7%A2%D7%A1%D7%A7_%D7%95%D7%94%D7%A2%D7%91%D7%A8%D7%AA%D7%95_%D7%9C%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%28%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%A0%D7%99%D7%9B%D7%95%D7%99%D7%99%D7%9D%29",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "אם התשלום מועבר באמצעות אתר האינטרנט של רשות המסים, ניתן לבצע אותו עד ל-19 בחודש.",
+   "confidence": "high"
+  },
+  {
+   "id": "ita-126-30-april",
+   "claim": "Annual Form 126 online by 30 April after the tax year",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%91%D7%9E%D7%A7%D7%95%D7%A8_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99_%D7%94%D7%A2%D7%A1%D7%A7_%D7%95%D7%94%D7%A2%D7%91%D7%A8%D7%AA%D7%95_%D7%9C%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%28%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%A0%D7%99%D7%9B%D7%95%D7%99%D7%99%D7%9D%29",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "להגיש באופן מקוון עד ל-30 באפריל שלאחר שנת המס שלגביה מוגש הדו\"ח.",
+   "confidence": "high"
+  },
+  {
+   "id": "ita-126-form",
+   "claim": "The annual employer report of employment income is Form 126",
+   "claim_type": "form-number",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%91%D7%9E%D7%A7%D7%95%D7%A8_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99_%D7%94%D7%A2%D7%A1%D7%A7_%D7%95%D7%94%D7%A2%D7%91%D7%A8%D7%AA%D7%95_%D7%9C%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%28%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%A0%D7%99%D7%9B%D7%95%D7%99%D7%99%D7%9D%29",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "המעסיק יגיש דו\"ח שנתי לגבי תשלום הכנסת עבודה לעובד/ת (טופס 126).",
+   "confidence": "high"
+  },
+  {
+   "id": "ita-102-current",
+   "claim": "The Tax Authority calls the current withholding reports Form 102",
+   "claim_type": "form-number",
+   "source_url": "https://www.gov.il/he/service/report126",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "ככלל, הדרישה להגשת דו\\\"ח בניכויים שנתי, היא בעקבות סיווג התיק והדיווחים השוטפים (טופסי 102) שדווחו בתיק במהלך השנה השוטפת",
+   "confidence": "high"
+  },
+  {
+   "id": "f106-31-march",
+   "claim": "Form 106 must be given to the employee by 31.03 for the previous tax year",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%98%D7%95%D7%A4%D7%A1_106",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "על המעסיק למסור לעובד את הטופס עד ה-31.03 של כל שנה, עבור שנת המס הקודמת.",
+   "confidence": "high"
+  },
+  {
+   "id": "pay-9th",
+   "claim": "Monthly employees are paid at the end of the month and no later than the 9th of the next month",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%9E%D7%95%D7%A2%D7%93_%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%94%D7%A9%D7%9B%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "עובדים חודשיים (שמקבלים משכורת קבועה בכל חודש) זכאים לקבל את שכרם עם תום החודש שעבורו הוא משולם, ועד לא יאוחר מהיום ה-9 לחודש העוקב.",
+   "confidence": "high"
+  },
+  {
+   "id": "payslip-9th",
+   "claim": "The payslip is due by the 9th day after the date wages are due",
+   "claim_type": "date",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%9C%D7%95%D7%A9_%D7%A9%D7%9B%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "מעסיק מחויב למסור לעובדיו תלוש שכר עם פרטי השכר ששילם להם, לכל המאוחר ביום התשיעי שלאחר המועד שבו עליו לשלם את השכר.",
+   "confidence": "high"
+  },
+  {
+   "id": "payslip-5000",
+   "claim": "Missing or incomplete payslips can bring exemplary damages of up to 5,000 NIS per payslip",
+   "claim_type": "currency",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%9C%D7%95%D7%A9_%D7%A9%D7%9B%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "אי מתן תלושים או מתן תלושים לא מפורטים עשויים לזכות את העובד בפיצויים לדוגמה (ללא הוכחת נזק) של עד 5,000 ₪ לכל תלוש",
+   "confidence": "high"
+  },
+  {
+   "id": "payslip-items",
+   "claim": "Payslip items per the Wage Protection Law schedule: seniority and start date, period and hours, leave balances, regular pay and overtime, taxable totals and cumulative, deductions with type and rate, employer pension and keren deposits, identity details, payment method, minimum wage",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%9C%D7%95%D7%A9_%D7%A9%D7%9B%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "בהתאם לתוספת לחוק הגנת השכר, תלוש השכר צריך לכלול את הפרטים הבאים:",
+   "confidence": "high"
+  },
+  {
+   "id": "payslip-items-b",
+   "claim": "Seniority including start date",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%9C%D7%95%D7%A9_%D7%A9%D7%9B%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "ותק העובד, כולל תאריך תחילת ההעסקה, ובמקרה של חילופי מעסיקים",
+   "confidence": "high"
+  },
+  {
+   "id": "payslip-items-c",
+   "claim": "Deductions with type and rate",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%9C%D7%95%D7%A9_%D7%A9%D7%9B%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "ניכויים מהשכר כגון: מס הכנסה, דמי ביטוח לאומי, דמי ביטוח בריאות, ניכוי לביטוח פנסיוני או לקופת גמל (יש לציין מה הקופה שאליה הניכוי מיועד), וכל ניכוי אחר. לגבי כל ניכוי יש לפרט מה סוגו ומה שיעורו.",
+   "confidence": "high"
+  },
+  {
+   "id": "payslip-items-d",
+   "claim": "Minimum wage monthly and hourly must appear",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%9C%D7%95%D7%A9_%D7%A9%D7%9B%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "יש לציין מה שכר המינימום לחודש ומה שכר המינימום לשעה בתקופת התשלום.",
+   "confidence": "high"
+  },
+  {
+   "id": "payslip-items-e",
+   "claim": "Employer pension and keren deposits",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%9C%D7%95%D7%A9_%D7%A9%D7%9B%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "הפרשות המעסיק המשולמות לביטוח פנסיוני וקרן השתלמות.",
+   "confidence": "high"
+  },
+  {
+   "id": "payslip-items-f",
+   "claim": "Leave and sick balances",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%9C%D7%95%D7%A9_%D7%A9%D7%9B%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "מספר ימי החופשה וימי המחלה שנוצלו באותו חודש ומספר הימים שנותרו.",
+   "confidence": "high"
+  },
+  {
+   "id": "payslip-items-g",
+   "claim": "Taxable totals and cumulative for the year",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%9C%D7%95%D7%A9_%D7%A9%D7%9B%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "סך כל השכר והתשלומים האחרים החייבים במס הכנסה ודמי ביטוח לאומי וכן הסכום המצטבר שלהם בשנת המס.",
+   "confidence": "high"
+  },
+  {
+   "id": "payslip-electronic",
+   "claim": "An electronic payslip needs the employee written consent",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%9C%D7%95%D7%A9_%D7%A9%D7%9B%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "העובד הסכים לכך בכתב וחתם על טופס הסכמה לקבל תלוש שכר באמצעים אלקטרוניים",
+   "confidence": "high"
+  },
+  {
+   "id": "mw-2026",
+   "claim": "From 01.04.2026 minimum wage is 6,443.85 NIS monthly and 35.40 NIS hourly",
+   "claim_type": "currency",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A9%D7%9B%D7%A8_%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "החל מיום 01.04.2026 שכר המינימום הוא 6,443.85 ₪ לחודש למשרה מלאה ו-35.40 ₪ לשעה",
+   "confidence": "high"
+  },
+  {
+   "id": "mw-2025",
+   "claim": "April 2025 to March 2026: 6,247.67 NIS monthly and 34.33 NIS hourly",
+   "claim_type": "currency",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A9%D7%9B%D7%A8_%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "ממשכורת אפריל 2025 ועד משכורת מרץ 2026 (כולל) 6,247.67 ₪ 34.33 ₪",
+   "confidence": "high"
+  },
+  {
+   "id": "mw-youth",
+   "claim": "From 01.04.2026 youth hourly minimum: to 16 26.07, 16-17 27.94, 17-18 30.92 NIS",
+   "claim_type": "currency",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A9%D7%9B%D7%A8_%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D_%D7%9C%D7%A0%D7%95%D7%A2%D7%A8",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "החל מיום 01.04.2026 שכר המינימום עד גיל 16 הוא 26.07 ₪ לשעה, בגיל 17-16 הוא 27.94 ₪ לשעה , ובגיל 18-17 הוא 30.92 ₪ לשעה",
+   "confidence": "high"
+  },
+  {
+   "id": "hours-182",
+   "claim": "Full-time: 42 weekly hours, 182 monthly hours; hourly value of a monthly salary is salary / 182",
+   "claim_type": "threshold",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%9C%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%9C%D7%A0%D7%99%D7%94%D7%95%D7%9C_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "אם העובד עובד שעות חודשיות קבועות, יש לחלק את שעות עבודתו החודשיות ב- 182.",
+   "confidence": "high"
+  },
+  {
+   "id": "hours-42",
+   "claim": "Weekly hours divided by 42 for job percentage",
+   "claim_type": "threshold",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%9C%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%9C%D7%A0%D7%99%D7%94%D7%95%D7%9C_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "אם העובד עובד שעות שבועיות קבועות יש לחלק את שעות עבודתו השבועיות ב- 42.",
+   "confidence": "high"
+  },
+  {
+   "id": "guide-35-40",
+   "claim": "Kolzchut rule of thumb: add about 35-40% on gross for employment cost",
+   "claim_type": "percentage",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%9C%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%9C%D7%A0%D7%99%D7%94%D7%95%D7%9C_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "לצורך חישוב עלות התעסוקה של עובדים מקובל להוסיף כ-35-40% על שכר הברוטו שלהם.",
+   "confidence": "high"
+  },
+  {
+   "id": "kh-ceiling",
+   "claim": "Keren hishtalmut tax benefit: employer up to 7.5%, employee 2.5%, salary ceiling 188,544 NIS a year (15,712 monthly) in 2026",
+   "claim_type": "currency",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "וזאת עד לתקרת שכר שנתי של 188,544 ₪ (שכר חודשי ממוצע של 15,712 ₪), נכון ל-2026.",
+   "confidence": "high"
+  },
+  {
+   "id": "kh-rates",
+   "claim": "Employer at most 7.5% and at most 3 times the employee share; employee 2.5%",
+   "claim_type": "percentage",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "הסכום המקסימלי שהפריש העובד אינו עולה על 2.5% מהשכר ולא יותר מ-4,713.6 ₪ לשנה (בממוצע 392.8 ₪ לחודש), והסכום המקסימלי שהפריש המעסיק אינו עולה על 7.5% מהשכר",
+   "confidence": "high"
+  },
+  {
+   "id": "kh-excess",
+   "claim": "Employer deposit above the ceiling is income of the employee at deposit",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "הפקדה של המעסיק מעבר לתקרה תיחשב כהכנסה של העובד כבר במועד ההפקדה לקרן",
+   "confidence": "high"
+  },
+  {
+   "id": "travel-22-60",
+   "claim": "Travel reimbursement: discounted bus fare up to 22.60 NIS a day or a monthly pass, whichever is cheaper",
+   "claim_type": "currency",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%97%D7%96%D7%A8_%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%A0%D7%A1%D7%99%D7%A2%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "גובה ההחזר הוא לפי תעריף נסיעה מוזל באוטובוס ועד 22.60 ₪ ליום או לפי עלות הסדר \"חודשי אזורי או ארצי\", לפי הזול מביניהם",
+   "confidence": "high"
+  },
+  {
+   "id": "travel-taxable",
+   "claim": "Travel reimbursement is taxable income; the employer withholds income tax, BL and health",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%97%D7%96%D7%A8_%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%A0%D7%A1%D7%99%D7%A2%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "ההחזר נחשב להכנסה לצורכי מס, ועל המעסיק לנכות ממנו את הסכומים הנדרשים למס הכנסה, לדמי ביטוח לאומי וכן לדמי ביטוח בריאות",
+   "confidence": "high"
+  },
+  {
+   "id": "birur-national-court",
+   "claim": "The prior-pension inquiry duty was set by the National Labor Court",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%94_%D7%A2%D7%9C_%D7%94%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%9C%D7%A2%D7%A8%D7%95%D7%9A_%D7%91%D7%99%D7%A8%D7%95%D7%A8_%D7%A2%D7%9D_%D7%A2%D7%95%D7%91%D7%93_%D7%97%D7%93%D7%A9_%D7%91%D7%93%D7%91%D7%A8_%D7%A7%D7%99%D7%95%D7%9E%D7%95_%D7%A9%D7%9C_%D7%94%D7%A1%D7%93%D7%A8_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%A7%D7%95%D7%93%D7%9D",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "ערכאה: בית הדין הארצי לעבודה",
+   "confidence": "high"
+  },
+  {
+   "id": "notice-burden",
+   "claim": "If no notice was given, the employer bears the burden of proof on the notice topics",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%93%D7%A2%D7%94_%D7%A2%D7%9C_%D7%AA%D7%A0%D7%90%D7%99_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "והמעסיק לא מסר את ההודעה, על המעסיק תהיה חובת ההוכחה שהוא נהג על פי המוסכם ביניהם.",
+   "confidence": "high"
+  },
+  {
+   "id": "kh-employer-7-5",
+   "claim": "Employer keren hishtalmut deposit up to 7.5% of the base salary",
+   "claim_type": "percentage",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "הפרשות המעסיק לא עולות על 7.5% מהשכר הקובע",
+   "confidence": "high"
+  },
+  {
+   "id": "f106-he",
+   "claim": "Form 106 summarises the employee annual pay and deductions",
+   "claim_type": "form-number",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%98%D7%95%D7%A4%D7%A1_106",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "טופס 106 מרכז ומסכם את הנתונים והרכיבים של כל",
+   "confidence": "high"
+  },
+  {
+   "id": "f5329-he",
+   "claim": "Form 5329 is the personal details and income sources report",
+   "claim_type": "form-number",
+   "source_url": "https://www.gov.il/he/service/itc5329",
+   "source_fetched_at": "2026-12-08T10:00:00Z",
+   "raw_snippet": "דו\\\"ח פרטים אישיים והצהרה על מקורות הכנסה (טופס 5329)",
+   "confidence": "high"
+  },
+  {
+   "id": "mimshak-cond-1",
+   "claim": "Exemption condition 1: details given once and unchanged",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%99%D7%95%D7%95%D7%97_%D7%9E%D7%A7%D7%95%D7%95%D7%9F_%D7%A9%D7%9C_%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%A2%D7%9C_%D7%94%D7%A4%D7%A7%D7%93%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA_%D7%95%D7%9C%D7%A7%D7%95%D7%A4%D7%AA_%D7%92%D7%9E%D7%9C",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "המעסיק מסר לחברה המנהלת פעם אחת את פרטיו, את פרטי העובד ואת פרטי הקופה, והפרטים לא שונו.",
+   "confidence": "high"
+  },
+  {
+   "id": "mimshak-cond-2",
+   "claim": "Exemption condition 2: deposit amount identical to the initial report",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%99%D7%95%D7%95%D7%97_%D7%9E%D7%A7%D7%95%D7%95%D7%9F_%D7%A9%D7%9C_%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%A2%D7%9C_%D7%94%D7%A4%D7%A7%D7%93%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA_%D7%95%D7%9C%D7%A7%D7%95%D7%A4%D7%AA_%D7%92%D7%9E%D7%9C",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "סכום ההפקדה לעובד זהה לסכום שהופקד במועד הדיווח הראשוני.",
+   "confidence": "high"
+  },
+  {
+   "id": "mimshak-cond-3",
+   "claim": "Exemption condition 3: credit-card or direct-debit collection instruction",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%99%D7%95%D7%95%D7%97_%D7%9E%D7%A7%D7%95%D7%95%D7%9F_%D7%A9%D7%9C_%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%A2%D7%9C_%D7%94%D7%A4%D7%A7%D7%93%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA_%D7%95%D7%9C%D7%A7%D7%95%D7%A4%D7%AA_%D7%92%D7%9E%D7%9C",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "המעסיק נתן לחברה המנהלת הוראה לגביית כספים בכרטיס אשראי או הרשאה לחיוב חשבון.",
+   "confidence": "high"
+  },
+  {
+   "id": "mimshak-cond-4",
+   "claim": "Exemption condition 4: the managing company approved not reporting at deposit time",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%99%D7%95%D7%95%D7%97_%D7%9E%D7%A7%D7%95%D7%95%D7%9F_%D7%A9%D7%9C_%D7%9E%D7%A2%D7%A1%D7%99%D7%A7_%D7%A2%D7%9C_%D7%94%D7%A4%D7%A7%D7%93%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA_%D7%95%D7%9C%D7%A7%D7%95%D7%A4%D7%AA_%D7%92%D7%9E%D7%9C",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "החברה המנהלת אישרה למעסיק לא לדווח במועד ההפקדה.",
+   "confidence": "high"
+  },
+  {
+   "id": "travel-mandatory",
+   "claim": "Travel reimbursement is owed to every employee who needs transport to reach work and does not come on employer transport",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%97%D7%96%D7%A8_%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%A0%D7%A1%D7%99%D7%A2%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "כל עובד הזקוק לתחבורה כדי להגיע למקום עבודתו, ואינו מגיע בהסעה מטעם המעסיק.",
+   "confidence": "high"
+  },
+  {
+   "id": "travel-500m",
+   "claim": "An employee living under 500 m from work is in most cases treated as not needing transport",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%97%D7%96%D7%A8_%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%A0%D7%A1%D7%99%D7%A2%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "עובד המתגורר במרחק הקצר מ-500 מטרים ממקום עבודתו שהוא מרחק הליכה סביר, נחשב ברוב המקרים כמי שאינו זקוק לתחבורה.",
+   "confidence": "high"
+  },
+  {
+   "id": "travel-in-addition",
+   "claim": "Travel reimbursement is paid in addition to the agreed wage",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%97%D7%96%D7%A8_%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%A0%D7%A1%D7%99%D7%A2%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "החזר הוצאות נסיעה משולם לעובד בנוסף לשכר שעליו סיכמו המעסיק והעובד.",
+   "confidence": "high"
+  },
+  {
+   "id": "travel-actual-days",
+   "claim": "Monthly travel = actual work days attended x daily cost up to the daily maximum",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%97%D7%96%D7%A8_%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%A0%D7%A1%D7%99%D7%A2%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "יש להכפיל את מספר ימי העבודה בפועל שבהם הגיע העובד לעבודה בעלות היומית של הנסיעה מביתו למקום העבודה וחזרה, עד לסכום ההחזר המרבי ליום.",
+   "confidence": "high"
+  },
+  {
+   "id": "travel-monthly-pass",
+   "claim": "If a monthly pass is cheaper than daily cost x work days, the employer may pay the pass cost",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%97%D7%96%D7%A8_%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%A0%D7%A1%D7%99%D7%A2%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "אם עלות הסדר נסיעה חודשי אזורי או ארצי זולה מעלות נסיעה יומית כפול ימי העבודה בחודש, המעסיק רשאי לתת החזר הוצאות בשווי עלות הסדר הנסיעה החודשי.",
+   "confidence": "high"
+  },
+  {
+   "id": "travel-part-time",
+   "claim": "A part-time employee is owed travel for every day transport was needed",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%97%D7%96%D7%A8_%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%A0%D7%A1%D7%99%D7%A2%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "עובד במשרה חלקית זכאי להחזר עבור כל יום שבו נזקק לתחבורה כדי להגיע לעבודה.",
+   "confidence": "high"
+  },
+  {
+   "id": "travel-order",
+   "claim": "General travel extension order in force from 11.08.2016",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%97%D7%96%D7%A8_%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%A0%D7%A1%D7%99%D7%A2%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "צו הרחבה בדבר השתתפות מעסיק בהוצאות נסיעה לעבודה וממנה מיום 11.08.2016",
+   "confidence": "high"
+  },
+  {
+   "id": "p100-required",
+   "claim": "Every employer must file a general online report and a monthly per-employee report for all employees",
+   "claim_type": "law",
+   "source_url": "https://www.btl.gov.il/Insurance/Maasik/Pages/personal100.aspx",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "מעסיק מחויב בדיווח כללי מקוון ובדיווח חודשי פרטני עבור כל העובדים השכירים/מקבלי פנסיה מוקדמת, באופן הבא:",
+   "confidence": "high"
+  },
+  {
+   "id": "p100-small",
+   "claim": "Employers of up to 180 employees are bound from the October 2021 report",
+   "claim_type": "law",
+   "source_url": "https://www.btl.gov.il/Insurance/Maasik/Pages/personal100.aspx",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "מי שמעסיק עד 180 עובדים/מקבלי פנסיה מוקדמת (סך כל חוזי הדיווח) - מחויב מהדיווח של חודש אוקטובר 2021",
+   "confidence": "high"
+  },
+  {
+   "id": "p100-file",
+   "claim": "The per-employee report is the monthly file 100, filed online",
+   "claim_type": "law",
+   "source_url": "https://www.btl.gov.il/Insurance/Maasik/Pages/personal100.aspx",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "דיווח פרטני מקוון (קובץ 100 חודשי) - יש להגיש עבור כל העובדים/מקבלי פנסיה מוקדמת דיווח חודשי פרטני באופן מקוון בקובץ 100 חודשי (פירוט עובדים).",
+   "confidence": "high"
+  },
+  {
+   "id": "p100-no-paper",
+   "claim": "No paper Form 102",
+   "claim_type": "law",
+   "source_url": "https://www.btl.gov.il/Insurance/Maasik/Pages/personal100.aspx",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "שימו לב, אין לדווח באמצעות טופס נייר.",
+   "confidence": "high"
+  },
+  {
+   "id": "p100-no-report",
+   "claim": "Missing the per-employee report leads to a determination in the absence of a report",
+   "claim_type": "law",
+   "source_url": "https://www.btl.gov.il/Insurance/Maasik/Pages/personal100.aspx",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "שימו לב, אי דיווח הדו\"ח הפרטני בזמן, ייצור קביעה בהעדר דיווח.",
+   "confidence": "high"
+  },
+  {
+   "id": "p100-payroll-file",
+   "claim": "The file can be prepared in the payroll system and uploaded",
+   "claim_type": "law",
+   "source_url": "https://www.btl.gov.il/Insurance/Maasik/Pages/personal100.aspx",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "כמו כן ניתן לטעון קובץ שהוכן במערכת השכר, ולשלוח אותו אלינו באמצעות אתר התשלומים",
+   "confidence": "high"
+  },
+  {
+   "id": "havraa-after-year1",
+   "claim": "Havraa is owed only after the first year of work",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "עובד זכאי לדמי הבראה רק לאחר שהשלים את שנת עבודתו הראשונה במקום העבודה (12 חודשים של יחסי עובד-מעסיק).",
+   "confidence": "high"
+  },
+  {
+   "id": "havraa-retro",
+   "claim": "After a year, havraa is paid retroactively from the first day",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "לאחר שהשלים העובד שנת עבודה (12 חודשים) אצל המעסיק, הוא זכאי לתשלום דמי הבראה רטרואקטיבית, החל מיום עבודתו הראשון.",
+   "confidence": "high"
+  },
+  {
+   "id": "havraa-2026",
+   "claim": "Havraa in the private sector for recuperation year 2026 is 451.5 NIS a day",
+   "claim_type": "rate",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "דמי ההבראה במגזר הפרטי לשנת ההבראה 2026 עומדים על 451.5 ש\"ח.",
+   "confidence": "high"
+  },
+  {
+   "id": "havraa-5-days",
+   "claim": "Year 1 = 5 havraa days, pro-rated by job size",
+   "claim_type": "rate",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "עבור השנה הראשונה הוא יקבל דמי הבראה עבור יומיים וחצי (5 ימים X‏ 50% משרה).",
+   "confidence": "high"
+  },
+  {
+   "id": "havraa-part-time",
+   "claim": "Havraa is pro-rated by job fraction",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "דמי ההבראה מחושבים באופן יחסי לפי חלקיות המשרה ובאופן יחסי לתקופת העסקה חלקית במהלך השנה.",
+   "confidence": "high"
+  },
+  {
+   "id": "havraa-hourly-182",
+   "claim": "For an hourly worker the job fraction is monthly hours / 182 in the Kol Zchut example",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "1,376.83 ₪ = 182 / ‏ 92.5 ‏ X ‏ 451.5 ‏ X ‏ 6 ימים.",
+   "confidence": "high"
+  },
+  {
+   "id": "havraa-summer",
+   "claim": "Havraa is usually paid with a summer salary (June to September)",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "דמי ההבראה משולמים לרוב כתוספת לאחת המשכורות של חודשי הקיץ (יוני - ספטמבר)",
+   "confidence": "high"
+  },
+  {
+   "id": "havraa-next-payment",
+   "claim": "An employee who has not completed a year by the payment date is paid at the next distribution",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "עובד שעד למועד תשלום דמי ההבראה טרם השלים שנה במקום העבודה, יקבל את דמי ההבראה במועד החלוקה הבא בשנה העוקבת.",
+   "confidence": "high"
+  },
+  {
+   "id": "mw-youth-173",
+   "claim": "Full time for a minor is 40 hours a week or 173 a month",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A9%D7%9B%D7%A8_%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D_%D7%9C%D7%A0%D7%95%D7%A2%D7%A8",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "משרה מלאה לבני נוער היא בהיקף של 40 שעות בשבוע (או 173 שעות בחודש).",
+   "confidence": "high"
+  },
+  {
+   "id": "mw-youth-hourly-173",
+   "claim": "Youth hourly minimum is the 173rd part of the youth monthly minimum",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A9%D7%9B%D7%A8_%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D_%D7%9C%D7%A0%D7%95%D7%A2%D7%A8",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "שכר המינימום לשעה יהיה החלק ה-173 של שכר המינימום החודשי שנקבע לבני הנוער בהתאם לגילם.",
+   "confidence": "high"
+  },
+  {
+   "id": "mw-youth-monthly",
+   "claim": "Youth monthly minimums from 01.04.2026: 4,510.7 (under 16), 4,832.89 (16), 5,348.4 (17)",
+   "claim_type": "rate",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A9%D7%9B%D7%A8_%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D_%D7%9C%D7%A0%D7%95%D7%A2%D7%A8",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "עד 16 70% 4,510.7 ₪ 26.07 ₪ עד 17 75% 4,832.89 ₪ 27.94 ₪ עד 18 83% 5,348.4 ₪ 30.92 ₪",
+   "confidence": "high"
+  },
+  {
+   "id": "mw-youth-birthday-month",
+   "claim": "In a birthday month a minor is paid pro rata by age in each part of the month",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A9%D7%9B%D7%A8_%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D_%D7%9C%D7%A0%D7%95%D7%A2%D7%A8",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "בחודש שבו חל יום הולדת של הנער, ישולם לו שכר באופן יחסי לפי גילו בכל אחד מחלקי החודש.",
+   "confidence": "high"
+  },
+  {
+   "id": "mw-18",
+   "claim": "From age 18 the adult minimum wage applies",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A9%D7%9B%D7%A8_%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "כל עובד מגיל 18 ומעלה זכאי לקבל שכר מינימום לבוגרים",
+   "confidence": "high"
+  },
+  {
+   "id": "mw-part-time",
+   "claim": "Part-time monthly minimum = job fraction x monthly minimum",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A9%D7%9B%D7%A8_%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "כדי לחשב את שכר המינימום לעובד במשרה חלקית (המשתכר על בסיס חודשי - כלומר משכורת חודשית קבועה) יש להכפיל את חלקיות המשרה בערך שכר המינימום החודשי.",
+   "confidence": "high"
+  },
+  {
+   "id": "mw-part-time-ex",
+   "claim": "Half time minimum 3,221.93 NIS",
+   "claim_type": "rate",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A9%D7%9B%D7%A8_%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "עובד בחצי משרה זכאי לשכר מינימום בגובה 3,221.93 ₪ (לפי החישוב: 1/2 × 6,443.85).",
+   "confidence": "high"
+  },
+  {
+   "id": "severance-difference",
+   "claim": "If only part of severance was deposited, the employer pays the difference directly",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "אם הופרשו רק חלק מהפיצויים לקרן, על המעסיק לשלם את ההפרש ישירות לעובד.",
+   "confidence": "high"
+  },
+  {
+   "id": "severance-833-topup",
+   "claim": "An employer may top severance up to 8.33% (1/12 of monthly wage), adding 2.33% to the 6%",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "יהיה רשאי לשלם השלמת פיצויי פיטורים עד ל-8.33% (1/12 מהשכר החודשי) ישירות לקופת גמל לקצבה, כלומר: להוסיף 2.33% על 6% שהוא מפריש מדי חודש.",
+   "confidence": "high"
+  },
+  {
+   "id": "pension-dec-example",
+   "claim": "Kol Zchut example: start 20.11.2025 with an active pension, money transferred at the end of the tax year, by 31.12.2025",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "אם יש לו ביטוח פנסיוני קודם שעדיין בתוקף, הוא יהיה זכאי לביטוח פנסיוני מיומו הראשון לעבודה, כאשר בפועל יועברו הכספים בתום שנת המס, כלומר עד ה-31.12.2025.",
+   "confidence": "high"
+  },
+  {
+   "id": "kh-exempt-amount",
+   "claim": "Employer keren deposit is exempt up to 7.5% of salary, max 14,140.8 a year (1,178.4 a month), and not more than 3x the employee share",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A7%D7%A8%D7%9F_%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "הסכום המקסימלי שהפריש המעסיק אינו עולה על 7.5% מהשכר ולא יותר מ-14,140.8 ₪ לשנה (בממוצע 1,178.4 ₪ לחודש) ובכל מקרה לא יותר מפי 3 מההפרשות של העובד.",
+   "confidence": "high"
+  },
+  {
+   "id": "hours-record",
+   "claim": "Every employer covered by the Hours of Work and Rest Law must keep an hours register (section 25)",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%94%D7%95%D7%9C_%D7%A4%D7%A0%D7%A7%D7%A1_%D7%A9%D7%A2%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%95%D7%9E%D7%A0%D7%95%D7%97%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "כל מי שמעסיק עובד שחלות עליו הוראות חוק שעות עבודה ומנוחה חייב לנהל עבורו פנקס שעות עבודה ומנוחה",
+   "confidence": "high"
+  },
+  {
+   "id": "hours-record-s25",
+   "claim": "Section 25 of the Hours of Work and Rest Law",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%94%D7%95%D7%9C_%D7%A4%D7%A0%D7%A7%D7%A1_%D7%A9%D7%A2%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%95%D7%9E%D7%A0%D7%95%D7%97%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "למידע נוסף ראו סעיף 25 ל חוק שעות עבודה ומנוחה",
+   "confidence": "high"
+  },
+  {
+   "id": "youth-medical",
+   "claim": "A minor may not be employed without a medical examination and approval",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%91%D7%93%D7%99%D7%A7%D7%95%D7%AA_%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%95%D7%AA_%D7%95%D7%90%D7%99%D7%A9%D7%95%D7%A8_%D7%A8%D7%A4%D7%95%D7%90%D7%99_%D7%9C%D7%A0%D7%95%D7%A2%D7%A8_%D7%A2%D7%95%D7%91%D7%93",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "אסור להעסיק נער, אלא אם כן נבדק בדיקה רפואית וניתן אישור רפואי לצורך עבודתו.",
+   "confidence": "high"
+  },
+  {
+   "id": "youth-night",
+   "claim": "No night work for a minor 20:00 to 08:00",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%90%D7%99%D7%A1%D7%95%D7%A8_%D7%94%D7%A2%D7%A1%D7%A7%D7%AA_%D7%A0%D7%95%D7%A2%D7%A8_%D7%91%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%9C%D7%99%D7%9C%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "אסור להעסיק בני נוער מתחת לגיל 18 בין השעות 20:00 בערב ל-08:00 בבוקר למחרת.",
+   "confidence": "high"
+  },
+  {
+   "id": "youth-night-16",
+   "claim": "Age 16 to 18 not under compulsory schooling: no work 22:00 to 06:00",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%90%D7%99%D7%A1%D7%95%D7%A8_%D7%94%D7%A2%D7%A1%D7%A7%D7%AA_%D7%A0%D7%95%D7%A2%D7%A8_%D7%91%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%9C%D7%99%D7%9C%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "אסור להעסיק בני נוער בגילאים 16 עד 18 ש חוק לימוד חובה לא חל עליהם בין השעות 22:00 בלילה ל-06:00 בבוקר למחרת.",
+   "confidence": "high"
+  },
+  {
+   "id": "youth-40h",
+   "claim": "No more than 40 hours a week for a minor",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%96%D7%9B%D7%95%D7%AA%D7%95%D7%9F_%D7%A0%D7%95%D7%A2%D7%A8_%D7%A2%D7%95%D7%91%D7%93",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "אסור למעסיק להעסיק בני נוער מעבר ל-40 שעות בשבוע, ובמהלך יום העבודה מעבר למכסת השעות הקבועות בחוק.",
+   "confidence": "high"
+  },
+  {
+   "id": "youth-bl-no-deduction",
+   "claim": "BL for working minors: the employer pays; youth BL page",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%9C%D7%90%D7%95%D7%9E%D7%99_%D7%9C%D7%91%D7%A0%D7%99_%D7%A0%D7%95%D7%A2%D7%A8_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "מעסיקים של בני נוער מתחת לגיל 18 מחויבים להפריש דמי ביטוח לאומי עבור הנערים העובדים.",
+   "confidence": "high"
+  },
+  {
+   "id": "sick-days-2-3",
+   "claim": "Sick days 2 and 3 are paid at 50%",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%9E%D7%97%D7%9C%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "על כל אחד מימי ההיעדרות השני והשלישי העובדים זכאים לתשלום בגובה 50% מהשכר שהיו אמורים לקבל באותו יום אילו עבדו.",
+   "confidence": "high"
+  },
+  {
+   "id": "sick-day-4",
+   "claim": "From day 4 sick pay is 100%",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%9E%D7%97%D7%9C%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "מיום ההיעדרות הרביעי והלאה העובדים זכאים לתשלום בגובה השכר המלא שהיו מקבלים אילו עבדו באותם ימים.",
+   "confidence": "high"
+  },
+  {
+   "id": "sick-accrual",
+   "claim": "1.5 sick days accrue per full month",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%9E%D7%97%D7%9C%D7%94",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "בכל חודש עבודה מלא, העובד צובר 1.5 ימי מחלה (18 ימי מחלה בשנת עבודה מלאה)",
+   "confidence": "high"
+  },
+  {
+   "id": "leave-paid",
+   "claim": "Paid annual leave by seniority and job size",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%A9%D7%A0%D7%AA%D7%99%D7%AA",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "כל עובד זכאי לימי חופשה שנקבעים בהתאם לוותק שצבר במקום עבודתו ובהתאם להיקף משרתו.",
+   "confidence": "high"
+  },
+  {
+   "id": "leave-youth-18",
+   "claim": "Minors get 18 leave days a year",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%A9%D7%A0%D7%AA%D7%99%D7%AA",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "בני נוער זכאים ל-18 ימי חופשה בשנה ללא קשר לוותק",
+   "confidence": "high"
+  },
+  {
+   "id": "section-14",
+   "claim": "Section 14 of the Severance Pay Law: monthly deposits to pension in place of severance pay",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A4%D7%99%D7%A6%D7%95%D7%99%D7%99_%D7%A4%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "הפרשות אלה באות במקום תשלום פיצויי הפיטורים בעת סיום ההעסקה. הסדר זה מבוסס על סעיף 14 לחוק פיצויי פיטורים .",
+   "confidence": "high"
+  },
+  {
+   "id": "pension-3-months-reading",
+   "claim": "Kol Zchut notes a possible reading that the active-pension deposits are due within 3 months of the start",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%91%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T14:00:00Z",
+   "raw_snippet": "יתכן שהפרשנות היא שאת ההפרשות יש לבצע תוך 3 חודשים מתחילת העסקתו של העובד, שכן אחרת הרצף הביטוחי עשוי להיפסק",
+   "confidence": "high"
+  },
+  {
+   "id": "youth-min-age",
+   "claim": "Minimum employment age 15, or 14 in an official school holiday",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%92%D7%99%D7%9C_%D7%94%D7%A2%D7%A1%D7%A7%D7%AA_%D7%A0%D7%95%D7%A2%D7%A8",
+   "source_fetched_at": "2026-12-08T15:00:00Z",
+   "raw_snippet": "גיל ההעסקה המינימלי לנוער בתקופת הלימודים הוא 15 שנה, ובחופשת לימודים רשמית 14 שנה",
+   "confidence": "high"
+  },
+  {
+   "id": "youth-14-holiday",
+   "claim": "Ages 14-15 only during an official school holiday",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%92%D7%99%D7%9C_%D7%94%D7%A2%D7%A1%D7%A7%D7%AA_%D7%A0%D7%95%D7%A2%D7%A8",
+   "source_fetched_at": "2026-12-08T15:00:00Z",
+   "raw_snippet": "ניתן להעסיק ילדים בגיל 14-15 רק במהלך חופשת לימודים רשמית.",
+   "confidence": "high"
+  },
+  {
+   "id": "youth-14-exemption",
+   "claim": "14-15 in the school year only with a schooling exemption and a Labor Minister permit",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%92%D7%99%D7%9C_%D7%94%D7%A2%D7%A1%D7%A7%D7%AA_%D7%A0%D7%95%D7%A2%D7%A8",
+   "source_fetched_at": "2026-12-08T15:00:00Z",
+   "raw_snippet": "אסור להעסיק ילדים בגילאים 14-15 במהלך שנת הלימודים, אלא אם ניתן לילד פטור מחוק לימוד חובה ושר העבודה נתן היתר להעסקת הילד.",
+   "confidence": "high"
+  },
+  {
+   "id": "youth-15-conditions",
+   "claim": "A 15-year-old under compulsory schooling may work in the school year only on listed conditions",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%92%D7%99%D7%9C_%D7%94%D7%A2%D7%A1%D7%A7%D7%AA_%D7%A0%D7%95%D7%A2%D7%A8",
+   "source_fetched_at": "2026-12-08T15:00:00Z",
+   "raw_snippet": "במהלך שנת הלימודים מותר להעסיק נוער בגיל 15-16 שחל עליו חוק לימוד חובה , בתנאי שאחד התנאים הבאים מתקיים:",
+   "confidence": "high"
+  },
+  {
+   "id": "youth-16-school-hours",
+   "claim": "Pupils 16+ after school hours only with the school's notice of study hours",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%92%D7%99%D7%9C_%D7%94%D7%A2%D7%A1%D7%A7%D7%AA_%D7%A0%D7%95%D7%A2%D7%A8",
+   "source_fetched_at": "2026-12-08T15:00:00Z",
+   "raw_snippet": "לאחר שעות הלימודים מותר להעסיק נערים בגיל 16 ומעלה שחל עליהם חוק לימוד חובה (לרבות מי שמלאו לו כבר 18 שנה, אך חוק לימוד חובה חל עליו) בתנאי שנמסרה למעסיק הודעה ממוסד החינוך שבו לומד הנער על שעות הלימודים שלו והנער אינו מועסק בשעות הלימודים.",
+   "confidence": "high"
+  },
+  {
+   "id": "youth-law-s2a",
+   "claim": "Youth Employment Law s.2(a): no child under 15 is employed (primary text)",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%95%D7%A2%D7%A8",
+   "source_fetched_at": "2026-12-08T15:00:00Z",
+   "raw_snippet": "לא יועסק ילד שעדיין לא מלאו לו 15 שנה.",
+   "confidence": "high"
+  },
+  {
+   "id": "youth-law-s2a-holiday",
+   "claim": "Youth Employment Law s.2A: a 14-year-old in an official school holiday, light work (primary text)",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%95%D7%A2%D7%A8",
+   "source_fetched_at": "2026-12-08T15:00:00Z",
+   "raw_snippet": "ילד שמלאו לו 14 שנה, מותר להעבידו בתקופת חופשת לימודים רשמית",
+   "confidence": "high"
+  },
+  {
+   "id": "s14-auto",
+   "claim": "Section 14 applies automatically to the mandatory extension-order severance deposits",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A1%D7%A2%D7%99%D7%A3_14_%D7%9C%D7%97%D7%95%D7%A7_%D7%A4%D7%99%D7%A6%D7%95%D7%99%D7%99_%D7%A4%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T15:00:00Z",
+   "raw_snippet": "בהתאם לצו ההרחבה, החל משנת 2014 חלה על המעסיק חובה להפריש 6% מהשכר לרכיב הפיצויים בקופת הגמל או בקרן הפנסיה וההסדר של סעיף 14 חל באופן אוטומטי על הפרשה זו.",
+   "confidence": "high"
+  },
+  {
+   "id": "s14-topup-notice",
+   "claim": "Extension order: written notice to the fund, copy to the employee, applies Section 14 to the 2.33% top-up",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%A1%D7%A2%D7%99%D7%A3_14_%D7%9C%D7%97%D7%95%D7%A7_%D7%A4%D7%99%D7%A6%D7%95%D7%99%D7%99_%D7%A4%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%9D",
+   "source_fetched_at": "2026-12-08T15:00:00Z",
+   "raw_snippet": "רשאי להודיע בהודעה בכתב לקופה עם העתק לעובד, שסעיף 14 חל גם על השלמת פיצויי הפיטורים.",
+   "confidence": "high"
+  }
+ ]
+}
