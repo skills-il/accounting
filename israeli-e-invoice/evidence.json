@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0",
   "skill": "israeli-e-invoice",
-  "generated_at": "2026-07-26T00:00:00Z",
+  "generated_at": "2026-12-23T00:40:00Z",
   "claims": [
     {
       "claim_id": "vat-rate-18",
       "claim": "Israel's standard VAT rate is 18%, in effect since 01.01.2025 (raised from 17%) and held through 2026. Example: net 15,000 NIS x 18% = 2,700 NIS VAT, total 17,700 NIS.",
       "source_url": "https://www.kolzchut.org.il/he/%D7%9E%D7%A1_%D7%A2%D7%A8%D7%9A_%D7%9E%D7%95%D7%A1%D7%A3_(%D7%9E%D7%A2%22%D7%9E)",
-      "raw_snippet": "סכום המע\"מ מחושב בשיעור קבוע ממחיר העסקה או הסחורה, והחל מיום 01.01.2025 הוא עומד על 18% ממחיר הרכישה או השירות (לפני כן, עד 31.12.2024, השיעור היה 17%).",
-      "fetched_at": "2026-06-16T00:00:00Z",
+      "raw_snippet": "סכום המע״מ מחושב בשיעור קבוע ממחיר העסקה או הסחורה, והחל מיום 01.01.2025 הוא עומד על 18% ממחיר הרכישה או השירות. עד 31.12.2024 היה שיעור המע\"מ 17%",
+      "fetched_at": "2026-12-23T00:25:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -17,15 +17,15 @@
         "scripts/validate_invoice.py"
       ],
       "verified_via": "browser",
-      "verified_at": "2026-07-26T00:00:00Z",
-      "verification_note": "gov.il returns HTTP 403 to scripted fetches; the 18% rate (in force since 1.1.2025, unchanged for 2026) was confirmed by reading the Tax Authority's rate page in a browser."
+      "verified_at": "2026-12-23",
+      "verification_note": "Kol Zchut page rendered in a browser on 2026-12-23 with the URL asserted; the quoted text was read from the live DOM."
     },
     {
       "claim_id": "allocation-thresholds-timeline",
       "claim": "Allocation-number net thresholds (before VAT): May 2024 > 25,000 NIS (25,000 ש\"ח); Jan 2025 > 20,000 NIS (20,000 ש\"ח); Jan 2026 > 10,000 NIS (10,000 ש\"ח); from June 1 2026 > 5,000 NIS (5,000 ש\"ח).",
-      "source_url": "https://www.greeninvoice.co.il/magazine/israel-invoice/",
-      "raw_snippet": "בשלב הראשון עמד הסכום על 25,000 ₪, והחל מה-1 ביוני 2026 הסכום ירד ועומד על 5,000 ₪. מאי 2024: 25,000 ₪. ינואר 2025: 20,000 ₪. ינואר 2026: 10,000 ש\"ח. יוני 2026 ואילך: 5,000 ש\"ח.",
-      "fetched_at": "2026-06-16T00:00:00Z",
+      "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
+      "raw_snippet": "לשנת 2024 – 25 אלף ₪. לשנת 2025 – 20 אלף ₪. החל מה-1 בינואר 2026 – 10,000 ₪ והחל מה-1 ביוני 2026 – 5,000 ₪",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -33,8 +33,8 @@
         "scripts/validate_invoice.py"
       ],
       "verified_via": "browser",
-      "verified_at": "2026-07-26T00:00:00Z",
-      "verification_note": "gov.il returns HTTP 403 to scripted fetches. The page was rendered in a browser and the threshold schedule read from the live DOM on 2026-07-26."
+      "verified_at": "2026-12-23",
+      "verification_note": "Page rendered in a browser on 2026-12-23 with location.href asserted; the quoted text was read from the live DOM. FAQ question 1; question 7 gives the start date (invoices dated after 4.5.2024). The amounts are before VAT."
     },
     {
       "claim_id": "june-2026-5000-in-effect",
@@ -53,7 +53,7 @@
       "claim": "VAT Law section 47(a2)(1) (סעיף 47(א2)(1) לחוק מע\"מ): an osek murshe must request an allocation number at the buyer's demand for a transaction whose amount before VAT exceeds the section 38(a1) threshold (סעיף 38(א1)), and the subsection does not apply to a zero-rated transaction",
       "source_url": "https://www.nevo.co.il/law_html/law00/72813.htm",
       "raw_snippet": "ובעסקה שסכומה, בלא המס, עולה על הסכום האמור בסעיף 38(א1), חייב הוא לעשות כן לפי דרישת הקונה",
-      "fetched_at": "2026-09-15T00:00:00Z",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -65,8 +65,8 @@
       "claim_id": "shaam-document-type-codes-table-2-5",
       "claim": "SHAAM Israel Invoice Model API Table 2.5 (v2.0, 7/2024) document type codes and allocation-number flags: 300 Invoice/transaction invoice (No), 305 Tax invoice (Yes), 310 Periodic tax invoice (Yes), 320 Tax invoice/receipt (Yes), 330 Credit tax invoice (No), 332 Pro forma invoice (Yes, see Article 3.5), 340 Reservation Tax Invoice (Yes), 345 Agent Tax Invoice (Yes), 348 Log command (Yes). There is no code 400 and no self-billing code.",
       "source_url": "https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-180724-en.pdf",
-      "raw_snippet": "Table 2.5: Types of documents. 300 Invoice/transaction invoice No; 305 Tax invoice Yes; 310 Periodic tax invoice Yes; 320 Tax invoice/receipt Yes; 330 Credit tax invoice No; 332 Pro forma invoice Yes (See explanation in Article 3.5); 340 Reservation Tax Invoice Yes; 345 Agent Tax Invoice Yes; 348 Log command Yes.",
-      "fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "Log command, will allow the bookkeeper to enter the mandatory fields in the invoice into the log command, and receive allocation numbers.",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -74,23 +74,23 @@
         "scripts/validate_invoice.py"
       ],
       "verified_via": "pdf",
-      "verified_at": "2026-09-15",
+      "verified_at": "2026-12-23",
       "verification_note": "Re-cited 2026-09-15: the KPMG copy returns 404. Table 2.5 read in the ITA API spec v2.0 via pdftotext: 300 No, 305 Yes, 310 Yes, 320 Yes, 330 No, 331 Credit tax invoice I No (future use), 332 Pro forma Yes (see Article 3.5), 340 Reservation Yes, 345 Agent Yes, 348 Log command Yes."
     },
     {
       "claim_id": "shaam-allocation-api",
-      "claim": "The ITA allocation API (spec v2.0), read in the spec PDF 2026-09-15. Single allocation: https://ita-api.taxes.gov.il/shaam/tsandbox/Invoices/v2/Approval and https://ita-api.taxes.gov.il/shaam/production/Invoices/v2/Approval. Batch: https://ita-api.taxes.gov.il/shaam/tsandbox/Multi-invoices/v2/MultiApproval and https://ita-api.taxes.gov.il/shaam/production/Multi-invoices/v2/MultiApproval. Lookup: sandbox https://ita-api.taxes.gov.il/shaam/tsandbox/invoice-information/v1/details and production https://openapi.taxes.gov.il/shaam/production/invoice-information/v1/details. Hosts: https://ita-api.taxes.gov.il and https://openapi.taxes.gov.il. InvoiceDecisionApi/v1 Cancel/Continue/FurtherObjection; OAuth2 User Restricted. The token URL is not stated in the spec, which refers to the OpenAPI User Guide https://secapp.taxes.gov.il/OpenApiUserGuide/OpenApiUserGuide.pdf. Reference implementation linked by the skill: https://github.com/dsaddan/Israel-Tax-Authority-OpenAPI-Taxes-Demo (both inventoried at HEAD, not re-read this cycle).",
+      "claim": "ITA allocation API, spec v2.0 (7/2024). Single allocation: https://ita-api.taxes.gov.il/shaam/tsandbox/Invoices/v2/Approval and https://ita-api.taxes.gov.il/shaam/production/Invoices/v2/Approval. Batch: https://ita-api.taxes.gov.il/shaam/tsandbox/Multi-invoices/v2/MultiApproval and https://ita-api.taxes.gov.il/shaam/production/Multi-invoices/v2/MultiApproval. Decisions: https://ita-api.taxes.gov.il/shaam/production/InvoiceDecisionApi/v1/Cancel, https://ita-api.taxes.gov.il/shaam/production/InvoiceDecisionApi/v1/Continue and https://ita-api.taxes.gov.il/shaam/production/InvoiceDecisionApi/v1/FurtherObjection. OAuth2 User Restricted. The token URL is not stated in the spec, which refers to the OpenAPI User Guide https://secapp.taxes.gov.il/OpenApiUserGuide/OpenApiUserGuide.pdf.",
       "source_url": "https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-180724-en.pdf",
-      "raw_snippet": "All services are powered by an OAuth2 protocol",
-      "fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "https://ita-api.taxes.gov.il/shaam/production/InvoiceDecisionApi/v1/Cancel",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "references/shaam-api-reference.md",
         "SKILL.md",
         "SKILL_HE.md"
       ],
       "verified_via": "pdf",
-      "verified_at": "2026-09-15",
-      "verification_note": "ITA API spec v2.0 via pdftotext. Endpoints read: ita-api.taxes.gov.il/shaam/{tsandbox|production}/Invoices/v2/Approval; Multi-invoices/v2/MultiApproval; invoice-information/v1/details and v1/confirmationNumber with sandbox on ita-api and PRODUCTION on openapi.taxes.gov.il; InvoiceDecisionApi/v1/{Cancel,Continue,FurtherObjection}. Authorizations: OAuth2 User Restricted. v1 allocation services discontinued after 31/12/2024. The token URL is NOT in the spec (it points to the OpenAPI User Guide), so the skill no longer states one."
+      "verified_at": "2026-12-23",
+      "verification_note": "Read with pdftotext 2026-12-23."
     },
     {
       "claim_id": "israeli-tin-luhn-check-digit",
@@ -111,134 +111,134 @@
       "claim": "Illustrative figures used in the skill's worked examples, all consistent with the verified 18% VAT rate and the SHAAM document-type rules. Example 1 (tax invoice 305): net 15,000 NIS (15,000 ש\"ח) + 18% VAT 2,700 = total 17,700 NIS (17,700 ש\"ח). Example 2 (plain receipt/kabala): 500 NIS (500 ש\"ח) cash payment, no allocation number. Example 3 (credit invoice 330): partial refund of 3,000 NIS (3,000 ש\"ח), no allocation number, references the original invoice.",
       "source_url": "https://www.kolzchut.org.il/he/%D7%9E%D7%A1_%D7%A2%D7%A8%D7%9A_%D7%9E%D7%95%D7%A1%D7%A3_(%D7%9E%D7%A2%22%D7%9E)",
       "raw_snippet": "סכום המע״מ מחושב בשיעור קבוע ממחיר העסקה או הסחורה, והחל מיום 01.01.2025 הוא עומד על 18% ממחיר הרכישה או השירות. עד 31.12.2024 היה שיעור המע\"מ 17%",
-      "fetched_at": "2026-06-16T00:00:00Z",
+      "fetched_at": "2026-12-23T00:25:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
       ],
       "claim_type": "derived",
-      "verified_via": "kolzchut page text read through the site MediaWiki API in a browser; snippet replaced with verbatim page text (the previous value was a generated summary)",
-      "verified_at": "2026-08-15",
-      "verification_note": "This is the skill's own worked arithmetic (15,000 x 18% = 2,700), recomputed rather than quoted from a source."
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "Kol Zchut page rendered in a browser on 2026-12-23 with the URL asserted; the quoted text was read from the live DOM. The example figures are the skill's own arithmetic at that rate."
     },
     {
       "claim_id": "reference-links",
-      "claim": "URL inventory of the Reference Links this skill cites, registered as links, not as evidence of each other: the ITA API spec PDF https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-180724-en.pdf, the ITA Israel-Invoice FAQ https://www.gov.il/he/pages/faq_israel_invoice, the API host https://ita-api.taxes.gov.il, the VAT Law on Nevo https://www.nevo.co.il/law_html/law00/72813.htm, and Kol Zchut https://www.kolzchut.org.il/he. The substantive rules are evidenced by the dedicated entries in this file.",
+      "claim": "URL inventory of the Reference Links this skill cites, registered as links, not as evidence of each other: https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-180724-en.pdf, https://www.gov.il/he/pages/faq_israel_invoice, https://ita-api.taxes.gov.il, https://www.nevo.co.il/law_html/law00/72813.htm and the software-house documents page https://www.gov.il/he/pages/israel-invoice-160723. The substantive rules are evidenced by the dedicated entries in this file.",
       "source_url": "https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-180724-en.pdf",
       "raw_snippet": "The disclosure obligation applies when four of the following conditions are met",
-      "fetched_at": "2026-09-15T00:00:00Z",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
       ],
       "verified_via": "pdf",
-      "verified_at": "2026-09-15",
+      "verified_at": "2026-12-23",
       "verification_note": "Reference Links now cite the ITA API spec PDF and the VAT Law on Nevo instead of the gov.il department page (an empty SPA shell to a fetch) and the generic Knesset laws page."
     },
     {
       "claim_id": "allocation-vat-amount-criterion",
-      "claim": "Recorded, NOT used by the skill: the ITA Israel-Invoice FAQ (read in a browser 2026-07-26 and 2026-09-15) states VAT-amount figures for the duty. That is administrative guidance; the statute (VAT Law s.38(a1), s.47(a2)(1)) tests the amount before VAT, and the skill follows the statute.",
+      "claim": "Stated in the skill next to the statutory test. That is administrative guidance; the statute (VAT Law s.38(a1), s.47(a2)(1)) tests the amount before VAT, and the skill keeps the statutory test as its default.",
       "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
       "raw_snippet": "הקריטריון לבקשת מספר הקצאה ודיווח בדוח המפורט הינו סכום המע\"מ כנגזרת של הסכום הקבוע בחוק. כלומר, לשנת 2025 נדרש מספר הקצאה רק כאשר סכום המע\"מ גבוה מ-3,600 ₪, החל מיום 1.1.2026 נדרש מספר הקצאה רק כאשר סכום המע\"מ גבוה מ-1,800 ₪, והחל מיום 1.6.2026 נדרש מספר הקצאה רק כאשר סכום המע\"מ גבוה מ-900 ₪.",
-      "fetched_at": "2026-07-26T00:00:00Z",
-      "verified_via": "browser",
-      "verified_at": "2026-07-26T00:00:00Z",
-      "verification_note": "gov.il returns HTTP 403 to scripted fetches; the page was rendered in a browser and the quoted text read from the live DOM.",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "Page rendered in a browser on 2026-12-23 with location.href asserted; the quoted text was read from the live DOM."
     },
     {
       "claim_id": "customer-number-sentinel-432",
       "claim": "Omitting the customer's osek/company number returns error 432 (\"the customer number is invalid\"); a customer who does not deduct input VAT is represented by the sentinel value 999999998.",
       "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
       "raw_snippet": "במידה ובעת בקשת מספר ההקצאה לא יצוין מספר העוסק/ח.פ של הלקוח - תוחזר שגיאה 432",
-      "fetched_at": "2026-07-26T00:00:00Z",
-      "verified_via": "browser",
-      "verified_at": "2026-07-26T00:00:00Z",
-      "verification_note": "gov.il returns HTTP 403 to scripted fetches; the page was rendered in a browser and the quoted text read from the live DOM.",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "Page rendered in a browser on 2026-12-23 with location.href asserted; the quoted text was read from the live DOM."
     },
     {
       "claim_id": "mixed-invoice-no-allocation",
-      "claim": "Recorded, NOT used by the skill: the ITA FAQ (read in a browser 2026-07-26 and 2026-09-15) states that a mixed invoice whose VAT stays under its VAT figure needs no number. This is administrative guidance, not in the statute; the skill does not rely on it and recommends requesting a number.",
+      "claim": "Stated in the skill next to the statutory test. This is administrative guidance, not in the statute; the skill reports both and recommends requesting a number.",
       "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
       "raw_snippet": "וערך המע\"מ בחשבונית קטן מסכום המע\"מ הנגזר מסכום עסקה החייב במספר הקצאה, הרי שאין חובה לפנות לקבלת מספר הקצאה בגין אותה עסקה, והלקוח שמקבל כזו חשבונית, אינו נדרש למספר הקצאה לצורך ניכוי מס תשומות",
-      "fetched_at": "2026-07-26T00:00:00Z",
-      "verified_via": "browser",
-      "verified_at": "2026-07-26T00:00:00Z",
-      "verification_note": "gov.il returns HTTP 403 to scripted fetches; rendered in a browser and read from the live DOM on 2026-07-26.",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "Page rendered in a browser on 2026-12-23 with location.href asserted; the quoted text was read from the live DOM."
     },
     {
       "claim_id": "refusal-four-alternatives",
       "claim": "On refusal the requester is offered four alternatives: cancel the request; continue without an allocation number; continue and offer the buyer a reverse charge, available only where the buyer is a registered osek murshe; or apply to the control unit and set a hearing. The reverse-charge route requires cancelling the refused invoice and issuing a new one with identical details except a zero VAT value and a different reference number, which receives a special allocation number and is reported as a zero-rated transaction.",
       "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
-      "raw_snippet": "בפני מבקש ההקצאה יוצגו לבחירה 4 החלופות הבאות: 1. ביטול הבקשה למספר הקצאה. 2. המשך העסקה ללא קבלת מספר הקצאה. 3. המשך העסקה - הצעה לקונה לקבל על עצמו את תשלום המס (\"היפוך חיוב\")",
-      "fetched_at": "2026-07-26T00:00:00Z",
-      "verified_via": "browser",
-      "verified_at": "2026-07-26T00:00:00Z",
-      "verification_note": "gov.il returns HTTP 403 to scripted fetches; rendered in a browser and read from the live DOM on 2026-07-26.",
+      "raw_snippet": "3. המשך העסקה - הצעה לקונה לקבל על עצמו את תשלום המס (\"היפוך חיוב\").",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "Page rendered in a browser on 2026-12-23 with location.href asserted; the quoted text was read from the live DOM."
     },
     {
       "claim_id": "system-failure-emergency-numbers",
       "claim": "Emergency allocation numbers are intended solely for a technological failure of the Tax Authority's own systems, not for a local communication fault. On a local failure the issuer has three options: request the number through the standalone application; wait, within the period the law allows (up to 14 days from the tax point), until the fault is fixed and only then issue the invoice; or issue the invoice without a number and request one retroactively once the fault is fixed.",
       "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
       "raw_snippet": "בכל מקרה של כשל \"מקומי\" - עומדות לרשות מוציא החשבונית 3 חלופות",
-      "fetched_at": "2026-07-26T00:00:00Z",
-      "verified_via": "browser",
-      "verified_at": "2026-07-26T00:00:00Z",
-      "verification_note": "gov.il returns HTTP 403 to scripted fetches; rendered in a browser and read from the live DOM on 2026-07-26.",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "Page rendered in a browser on 2026-12-23 with location.href asserted; the quoted text was read from the live DOM."
     },
     {
       "claim_id": "non-compliance-consequence",
       "claim": "An invoice dated after 4.5.2024 that requires an allocation number and does not carry one is disallowed as an input, and the input is automatically reduced from the inputs included in the detailed report. Deducting input VAT on the basis of a tax invoice with no allocation number is an offence under the VAT Law.",
       "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
       "raw_snippet": "ניכוי מס תשומות על סמך חשבונית מס ללא מספר הקצאה הינו עבירה על חוק מע\"מ",
-      "fetched_at": "2026-07-26T00:00:00Z",
-      "verified_via": "browser",
-      "verified_at": "2026-07-26T00:00:00Z",
-      "verification_note": "gov.il returns HTTP 403 to scripted fetches; rendered in a browser and read from the live DOM on 2026-07-26.",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "Page rendered in a browser on 2026-12-23 with location.href asserted; the quoted text was read from the live DOM."
     },
     {
       "claim_id": "reverse-charge-zero-rate-allocation",
       "claim": "In the reverse-charge alternative the supplier issues the customer an invoice with VAT at a rate of zero that DOES include an allocation number, and the customer issues a self-invoice and reports the allocation number from that zero invoice in the detailed report. An ordinary self-invoice unrelated to the new law needs no allocation number.",
       "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
       "raw_snippet": "יוציא הספק ללקוח חשבונית עם מע\"מ בשיעור 0% הכוללת מספר הקצאה, והלקוח יוציא חשבונית עצמית",
-      "fetched_at": "2026-07-26T00:00:00Z",
-      "verified_via": "browser",
-      "verified_at": "2026-07-26T00:00:00Z",
-      "verification_note": "gov.il returns HTTP 403 to scripted fetches; rendered in a browser and read from the live DOM on 2026-07-26.",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "Page rendered in a browser on 2026-12-23 with location.href asserted; the quoted text was read from the live DOM."
     },
     {
       "claim_id": "allocation-four-conditions",
       "claim": "Tax Authority API spec v2.0, section 1.2 (סעיף 1.2 במפרט; ובחוק סעיף 47(א2)(1)): The allocation-number duty applies only when four conditions all hold: amount before VAT above the threshold, a non-zero VAT component, the customer is a licensed dealer (osek murshe), and the customer requested a number; a number may be requested for any amount and customer, including credits",
       "source_url": "https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-180724-en.pdf",
-      "raw_snippet": "The invoice includes a non-zero VAT component. The customer is a \"licensed dealer\". The customer has requested an allocation number. However, an allocation number for each invoice may be requested, for any amount and for each customer including credits.",
-      "fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "However, an allocation number for each invoice may be requested, for any amount and for each customer including credits.",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -246,15 +246,15 @@
         "scripts/validate_invoice.py"
       ],
       "verified_via": "pdf",
-      "verified_at": "2026-09-15",
-      "verification_note": "ITA API Description v2.0 (7.2024), section 1.2, extracted with pdftotext. The same list opens 'The disclosure obligation applies when four of the following conditions are met'. Its year table (15,000 for 2026 etc.) is the ORIGINAL schedule, superseded by the accelerated one; only the four conditions are relied on. Corroborated in Hebrew by Grant Thornton Israel (25.5.2026): 'חשבוניות בשיעור אפס או חשבוניות הכוללות רק עסקאות פטורות אינן טעונות מספר הקצאה'."
+      "verified_at": "2026-12-23",
+      "verification_note": "pdftotext 2026-12-23. Section 1.2 lists four bulleted conditions: amount before VAT above the yearly threshold; \"The invoice includes a non-zero VAT component.\"; \"The customer is a licensed dealer\"; \"The customer has requested an allocation number.\" Its year table is the original schedule, superseded by the accelerated one; only the conditions are relied on."
     },
     {
       "claim_id": "refusal-hearing-timetable",
       "claim": "Refusal hearing timetable under VAT Law section 47(a2)(3)(b) and 47(a4) (סעיף 47(א4)): hearing within 2 business days of the online notice; a decision not given within 1 business day of the hearing counts as approval; objection within 30 days of the hearing; the director decides within 21 business days or the objection counts as accepted; appeal to the District Court",
       "source_url": "https://www.nevo.co.il/law_html/law00/72813.htm",
       "raw_snippet": "המנהל יחליט בהשגה בתוך 21 ימי עסקים מיום הגשתה",
-      "fetched_at": "2026-09-15T00:00:00Z",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
@@ -265,21 +265,20 @@
       "claim": "VAT Law section 38(a1): input tax on a tax invoice whose amount before VAT exceeds NIS 5,000 and which carries no number allocated by the director may not be deducted",
       "source_url": "https://www.nevo.co.il/law_html/law00/72813.htm",
       "raw_snippet": "לא יותר ניכוי מס התשומות הכלול בחשבונית מס שסכומה, בלא המס, עולה על 5,000 שקלים חדשים ושאינה כוללת מספר שהקצה לה המנהל",
-      "fetched_at": "2026-09-15T00:00:00Z",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/compliance-timeline.md",
         "references/domain-checklist.md"
-      ],
-      "verification_note": "Statute text on Nevo fetched with curl 2026-09-15 (UTF-8). The statute tests the amount BEFORE VAT; the ITA FAQ also states VAT-amount figures, which the skill does not use."
+      ]
     },
     {
       "claim_id": "vat-law-s47a2-zero-rate",
       "claim": "Section 47(a2) applies only to a tax invoice for a transaction that is not zero-rated",
       "source_url": "https://www.nevo.co.il/law_html/law00/72813.htm",
       "raw_snippet": "הוראות סעיף קטן זה יחולו לעניין חשבונית מס שהוצאה בשל עסקה שהמס שחל לגביה אינו בשיעור אפס",
-      "fetched_at": "2026-09-15T00:00:00Z",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -291,19 +290,18 @@
       "claim": "A number may be requested after the invoice is issued (סעיף 47(א2)(4)), but that does not change the section 38(a) deadline (סעיף 38(א)) to deduct input VAT within six months of the invoice date",
       "source_url": "https://www.nevo.co.il/law_html/law00/72813.htm",
       "raw_snippet": "עוסק מורשה רשאי לבקש מהמנהל להקצות מספר לחשבונית מס גם לאחר הוצאת החשבונית, אולם אין בכך כדי לשנות מהמועד הקבוע בסעיף 38(א)",
-      "fetched_at": "2026-09-15T00:00:00Z",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ],
-      "verification_note": "s.38(a) on the same page: 'ושהניכוי ייעשה בתוך ששה חדשים מיום הוצאת החשבונית'."
+      ]
     },
     {
       "claim_id": "reverse-charge-statute-a3",
       "claim": "Under section 47(a3) (סעיף 47(א3)) the buyer who takes on the tax issues a tax invoice in its own name bearing the allocated number and reports the transaction, and the supplier issues a zero-rate invoice stating it was issued under that subsection",
       "source_url": "https://www.nevo.co.il/law_html/law00/72813.htm",
       "raw_snippet": "הקונה יוציא חשבונית מס ערוכה על שמו הוא ויציין בה את המספר שהקצה לה המנהל",
-      "fetched_at": "2026-09-15T00:00:00Z",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
@@ -314,14 +312,437 @@
       "claim": "API spec section 2.2.2 (סעיף 2.2.2): the reverse-charge re-request uses a zero-rate invoice with the same Invoice_Id as the original and the value 3 in the action field, returns a special allocation number, and the printout carries the caption 'Customer must self-report this invoice'",
       "source_url": "https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-180724-en.pdf",
       "raw_snippet": "Customer must self-report this invoice",
-      "fetched_at": "2026-09-15T00:00:00Z",
+      "fetched_at": "2026-12-23T00:10:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
       ],
       "verified_via": "pdf",
-      "verified_at": "2026-09-15",
+      "verified_at": "2026-12-23",
       "verification_note": "pdftotext: 'The invoice will bear the same details (other than the reference number and tax amount) with the same Invoice_Id included in the original invoice and the value 3 in the action field.' Storno cancels the original."
+    },
+    {
+      "claim_id": "lookup-v2-addendum-2026",
+      "claim": "Addendum 2.0 / 6.2026: the invoice lookup service is V2 on https://ita-api.taxes.gov.il in sandbox and production: https://ita-api.taxes.gov.il/shaam/tsandbox/invoice-information/v2/details, https://ita-api.taxes.gov.il/shaam/production/invoice-information/v2/details, https://ita-api.taxes.gov.il/shaam/tsandbox/invoice-information/v2/confirmationNumber, https://ita-api.taxes.gov.il/shaam/production/invoice-information/v2/confirmationNumber. The issuer vat_number is mandatory; confirmation_number is type A30 (full number or 9 right-most digits); error 472 when information cannot be retrieved. The addendum announces changed production routing.",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-290726.pdf",
+      "raw_snippet": "https://ita-api.taxes.gov.il/shaam/production/invoice-information/v2/details",
+      "fetched_at": "2026-12-23T00:10:00Z",
+      "appears_in": [
+        "references/shaam-api-reference.md",
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "pdftotext 2026-12-23. The document warns of a change in the routing of requests to the production environment and says that in v2 the issuer number is mandatory."
+    },
+    {
+      "claim_id": "period-service-addendum-2025",
+      "claim": "Addendum 2.0 / 6.2025: supplier invoices for a period, sandbox https://ita-api.taxes.gov.il/shaam/tsandbox/MultiInvoiceInformationApi/v1/Details and production https://openapi.taxes.gov.il/shaam/production/MultiInvoiceInformationApi/v1/Details (host https://openapi.taxes.gov.il); errors 470, 471 and 472.",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-140725.pdf",
+      "raw_snippet": "https://openapi.taxes.gov.il/shaam/production/MultiInvoiceInformationApi/v1/Details",
+      "fetched_at": "2026-12-23T00:10:00Z",
+      "appears_in": [
+        "references/shaam-api-reference.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "pdftotext 2026-12-23."
+    },
+    {
+      "claim_id": "api-error-codes",
+      "claim": "API spec v2.0 application errors: 431, 434 invoice date too old, 435 invoice date more than a month ahead, 446 user_id or user_name required, 460 not approved, 461 unapproved invoice exists with no decision, 462 decision was sent, 463 no matching unapproved invoice. In the single Approval service input errors are returned with HTTP 400, and 460, 461 and 462 with HTTP 200. (Error 432 is evidenced separately, from the ITA FAQ.)",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-180724-en.pdf",
+      "raw_snippet": "No matching unapproved invoice found",
+      "fetched_at": "2026-12-23T00:10:00Z",
+      "appears_in": [
+        "references/shaam-api-reference.md",
+        "SKILL.md",
+        "SKILL_HE.md",
+        "scripts/validate_invoice.py"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "pdftotext 2026-12-23. Table 2.1: user_id (N9) \"Mandatory if no username is sent\", user_name (A25) \"Mandatory if no user ID is sent\"; vat_number and customer_vat_number N9."
+    },
+    {
+      "claim_id": "cash-basis-332-flow",
+      "claim": "API spec v2.0 section 2.4 (סעיף 2.4): a cash-basis dealer may request approval on the preliminary document (332); the document carries a note that its input tax cannot be offset; tax invoices are then sent with action=4 and the invoice_id of the preliminary document, limited in total to the approved amount; a refusal has the same alternatives except the reverse charge.",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-180724-en.pdf",
+      "raw_snippet": "be able to request an allocation confirmation through",
+      "fetched_at": "2026-12-23T00:10:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/invoice-types.md",
+        "references/domain-checklist.md",
+        "scripts/validate_invoice.py"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "pdftotext 2026-12-23."
+    },
+    {
+      "claim_id": "cash-basis-332-tolerance",
+      "claim": "ITA FAQ questions 27, 28 and 39: a tax invoice based on a preliminary document gets a number when it is lower than the approved amount or up to 5% above it; each tax invoice needs its own request; one tax invoice for several payment demands is a new request.",
+      "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
+      "raw_snippet": "ואף גבוה עד 5% מהסכום המקורי, הרי שהחשבונית תקבל מספר הקצאה",
+      "fetched_at": "2026-12-23T00:10:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "Page rendered in a browser on 2026-12-23 with location.href asserted; the quoted text was read from the live DOM."
+    },
+    {
+      "claim_id": "request-window",
+      "claim": "ITA FAQ questions 10 and 41: a number can be requested for an invoice dated up to 30 days (30 ימים) after the request, and retroactively up to one year after the invoice date; until it is received the customer cannot credit the VAT.",
+      "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
+      "raw_snippet": "ניתן לבקש מספר הקצאה עבור חשבונית שנושאת תאריך עד 30 ימים מאוחר ממועד הפנייה, וכן בקשה בדיעבד עבור חשבונית שיצאה שנה טרם הפנייה",
+      "fetched_at": "2026-12-23T00:10:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "scripts/validate_invoice.py",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "Page rendered in a browser on 2026-12-23 with location.href asserted; the quoted text was read from the live DOM."
+    },
+    {
+      "claim_id": "dealers-union-notice",
+      "claim": "ITA notice of 29 June 2026: from 1.7.2026 dealers registered in a dealers' union must request allocation numbers for transactions between union members; until 1.7.2027 a member that has not completed the technical changes may issue each other member one consolidated monthly tax invoice, with full VAT and an attached list; after 1.7.2027 each tax invoice needs its own request.",
+      "source_url": "https://www.gov.il/he/pages/pa290626-2",
+      "raw_snippet": "לאחר 1.7.2027 תידרש בקשת מספר הקצאה בנפרד לכל חשבונית מס שתוצא בעסקאות המתבצעות בין עוסקים הרשומים באיחוד עוסקים",
+      "fetched_at": "2026-12-23T00:10:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compliance-timeline.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "Page rendered in a browser on 2026-12-23 with location.href asserted; the quoted text was read from the live DOM."
+    },
+    {
+      "claim_id": "hearing-no-show",
+      "claim": "VAT Law section 47(a4)(3) (סעיף 47(א4)): if the applicant chooses not to attend the hearing, the preliminary decision is treated as a decision not to allocate a number.",
+      "source_url": "https://www.nevo.co.il/law_html/law00/72813.htm",
+      "raw_snippet": "בחר המבקש שלא להתייצב לשימוע, יראו את ההחלטה המקדמית כהחלטה שלא להקצות מספר",
+      "fetched_at": "2026-12-23T00:10:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "invoice-buyer-number",
+      "claim": "VAT Law section 47(b) (סעיף 47(ב)): a tax invoice states the VAT separately and the buyer's registration number, unless the director permits otherwise.",
+      "source_url": "https://www.nevo.co.il/law_html/law00/72813.htm",
+      "raw_snippet": "ובלבד שיפורטו בה המס בנפרד וכן מספר הרישום של הקונה",
+      "fetched_at": "2026-12-23T00:10:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "first-shekel-proposal",
+      "claim": "Press report of 26 July 2026: the Finance Ministry is considering an allocation number for every B2B invoice from the first shekel. A proposal, not law.",
+      "source_url": "https://www.bizportal.co.il/general/news/article/20036957",
+      "raw_snippet": "האוצר שוקל לחייב מספר הקצאה גם בעסקאות קטנות בין עסקים",
+      "fetched_at": "2026-12-23T00:10:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compliance-timeline.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "uniform-file-api-2027",
+      "claim": "ITA notice of 16 July 2026: from 1.1.2027 (1 January 2027) producers of accounting software that must be registered have to support API transmission of the uniform-structure file, as a condition of registration.",
+      "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-160726-1/he/IncomeTax_represent-info-160726-1.pdf",
+      "raw_snippet": "תוספת זאת הינה תנאי לרישום התוכנה",
+      "fetched_at": "2026-12-23T00:10:00Z",
+      "appears_in": [
+        "references/shaam-api-reference.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "pdftotext 2026-12-23."
+    },
+    {
+      "claim_id": "duty-start-date-2024",
+      "claim": "ITA FAQ question 50: an invoice dated up to and including 4 May 2024 (4/5/24) without an allocation number is accepted as an input, so the duty starts with invoices dated 5 May 2024 (5 במאי 2024).",
+      "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
+      "raw_snippet": "חשבונית שנושאת תאריך עד וכולל ה 4/5/24 שאינה כוללת מספר הקצאה תוכר כתשומה",
+      "fetched_at": "2026-12-23T00:10:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compliance-timeline.md",
+        "scripts/validate_invoice.py"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "Page rendered in a browser on 2026-12-23 with location.href asserted; the quoted text was read from the live DOM."
+    },
+    {
+      "claim_id": "credit-invoice-vat-rate",
+      "claim": "Tax Authority interpretation instruction 01/2025 of 5 December 2024: the VAT rate follows the tax point; a credit note that corrects a charge billed at 17% is issued at 17% even after 31.12.2024 (31 December 2024), as a separate credit note.",
+      "source_url": "https://www.capitax.co.il/Attachments/05122024.pdf",
+      "raw_snippet": "תופק אף היא באותו שיעור",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/invoice-types.md",
+        "scripts/validate_invoice.py",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "PDF text extracted and read 2026-12-23. Copy hosted by a CPA site. Full sentence, section 2(b): a credit note correcting, changing or cancelling a charge taxed at 17% is issued at the same rate, even if issued after 31/12/2024."
+    },
+    {
+      "claim_id": "threshold-2025-law",
+      "claim": "Law for Achieving the Budget Targets and Implementing the Economic Policy for the 2025 Budget Year, 5785-2025, sections 17-18 (סעיפים 17-18): replaces 15,000 with 10,000 until 31 May 2026 and deletes the later step; the amended section applies to tax invoices issued from 1 January 2026.",
+      "source_url": "https://www.capitax.co.il/Attachments/27032025.pdf",
+      "raw_snippet": "יחול על חשבוניות מס שהוצאו מיום י\"ב בטבת התשפ\"ו (1 בינואר 2026) ואילך",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compliance-timeline.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "image",
+      "verified_at": "2026-12-23",
+      "verification_note": "Book of Laws 3384 of 27.3.2025, page 395, sections 17 and 18, read from the rendered page image on 2026-12-23 (the PDF text layer is scrambled). Copy hosted by a CPA site."
+    },
+    {
+      "claim_id": "spec-superseded-thresholds",
+      "claim": "API spec v2.0 section 1.2 (סעיף 1.2) prints the original schedule: 15,000 NIS for 2026, 10,000 for 2027, 5,000 for 2028. Superseded.",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-180724-en.pdf",
+      "raw_snippet": "In 2026 – the amount before VAT is greater than NIS 15,000",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compliance-timeline.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "PDF text extracted and read 2026-12-23."
+    },
+    {
+      "claim_id": "mixed-invoice-vat-figures",
+      "claim": "ITA FAQ question 48: on a mixed invoice a number is needed only when the VAT is above 3,600 NIS (3,600 ש\"ח) in 2025, 1,800 NIS (1,800 ש\"ח) from 1.1.2026 and 900 NIS (900 ש\"ח) from 1.6.2026. Question 45: the customer may deduct without a number.",
+      "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
+      "raw_snippet": "החל מיום 1.6.2026 נדרש מספר הקצאה רק כאשר סכום המע\"מ גבוה מ-900 ₪",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compliance-timeline.md",
+        "scripts/validate_invoice.py"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "FAQ page rendered in a browser on 2026-12-23 with the URL asserted; the quoted text was read from the live DOM."
+    },
+    {
+      "claim_id": "no-splitting",
+      "claim": "ITA FAQ question 54: splitting one transaction into several invoices breaches the VAT Law and the bookkeeping rules.",
+      "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
+      "raw_snippet": "כל פיצול חשבונית הנוגעת לעסקה אחת העומדת על הסכום הקבוע בדין, הנה הפרת הוראות חוק מס ערך מוסף והוראות ניהול ספרים",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "FAQ page rendered in a browser on 2026-12-23 with the URL asserted; the quoted text was read from the live DOM."
+    },
+    {
+      "claim_id": "late-number-copy",
+      "claim": "ITA FAQ question 10: for a late number no new original is issued; a copy that includes the number is produced and the customer keeps both. An invoice older than 6 months can be deducted only after requesting an extension.",
+      "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
+      "raw_snippet": "אין להוציא מסמך מקור חדש הכולל את מספר ההקצאה אלא להפיק העתק שיכלול גם את מספר ההקצאה",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "FAQ page rendered in a browser on 2026-12-23 with the URL asserted; the quoted text was read from the live DOM."
+    },
+    {
+      "claim_id": "deduction-period-extension",
+      "claim": "VAT Law section 116(a) (סעיף 116(א)): the director may extend any period set in the law, and the input-VAT deduction period of section 38(a) up to five years.",
+      "source_url": "https://www.nevo.co.il/law_html/law00/72813.htm",
+      "raw_snippet": "ובלבד שלא יאריך את המועד לניכוי מס תשומות לפי סעיף 38(א) לתקופה העולה על חמש שנים",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "request-routes",
+      "claim": "ITA FAQ questions 3 and 4: the number is requested automatically by up-to-date accounting software, or in the dedicated web application by entering the customer number, amount before VAT, VAT and invoice number; another person needs an authorisation for \"Israel Invoice\" in the personal area.",
+      "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
+      "raw_snippet": "הפעולה תתבצע אוטומטית מהתוכנה, במהלך הרגיל של הפקת חשבונית המס",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "FAQ page rendered in a browser on 2026-12-23 with the URL asserted; the quoted text was read from the live DOM."
+    },
+    {
+      "claim_id": "request-routes-date-field",
+      "claim": "ITA directive 01/2025 (7 December 2025): the web application asks for the document number, customer number, amount before VAT, VAT and date.",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-071225-1/he/vat_inst-071225-1.pdf",
+      "raw_snippet": "היישום נועד לעוסקים המשתמשים בפנקסי חשבוניות",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "PDF text extracted and read 2026-12-23."
+    },
+    {
+      "claim_id": "hearing-kept-or-lost",
+      "claim": "API spec v2.0 section 2.2.2: after the cancelled invoice is locked in, the dealer may not apply for a hearing. ITA directive 01/2025: dealers who chose the reverse charge or continued without a number may still request a hearing.",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-180724-en.pdf",
+      "raw_snippet": "may not apply for a hearing after the",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/shaam-api-reference.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "PDF text extracted and read 2026-12-23. The second sentence was read in https://www.gov.il/BlobFolder/policy/inst-071225-1/he/vat_inst-071225-1.pdf, part on the hearing, item 2."
+    },
+    {
+      "claim_id": "printed-captions-hebrew",
+      "claim": "Hebrew API spec v2.0, sections 2.2.2 and 2.4: the captions printed on a reverse-charge invoice, on an invoice continued without a number and on a preliminary document.",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-180724.pdf",
+      "raw_snippet": "אין לנכות מס תשומות בגין חשבונית זו",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "PDF text extracted and read 2026-12-23. The other two captions were confirmed in the same document."
+    },
+    {
+      "claim_id": "tax-invoice-mandatory-wording",
+      "claim": "VAT (Bookkeeping) Regulations 1976, regulation 7 (section 9A(a)): a tax invoice carries the title, the words \"osek murshe\" with the registration number, and the word \"makor\" on the original only.",
+      "source_url": "https://www.btl.gov.il/Laws1/02_0022_100006.pdf",
+      "raw_snippet": "בדפוס על מקור חשבונית המס בלבד",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "PDF text extracted and read 2026-12-23."
+    },
+    {
+      "claim_id": "oauth-token-address",
+      "claim": "Tax Authority Open API guide: sandbox authorize and token addresses under openapi.taxes.gov.il/shaam/tsandbox/longtimetoken/oauth2; the refresh token is for one-time use and valid up to 3 months; the developer portal documents the token type of each service.",
+      "source_url": "https://www.gov.il/BlobFolder/service/connect-to-shaam/he/Service_Pages_shaam_Tax-Authority-Open-API.pdf",
+      "raw_snippet": "Refresh token is for one-time use for information security reasons.",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "references/shaam-api-reference.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "PDF text extracted and read 2026-12-23."
+    },
+    {
+      "claim_id": "developer-registration",
+      "claim": "OpenAPI User Guide: the sandbox comes first and needs no documents; production needs signed documents and Tax Authority approval sent by e-mail.",
+      "source_url": "https://secapp.taxes.gov.il/OpenApiUserGuide/OpenApiUserGuide.pdf",
+      "raw_snippet": "מותנה באישור רשות המסים",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "references/shaam-api-reference.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "PDF text extracted and read 2026-12-23."
+    },
+    {
+      "claim_id": "multiapproval-http-200",
+      "claim": "API spec v2.0 section 2.7 (סעיף 2.7): MultiApproval returns HTTP 200 if at least one invoice was approved or was refused for a reason other than incorrect data; its example carries errors 446, 435 and 434 inside a 200 response. Section 5: 403 means no permission to access the service.",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/israel-invoice-160723/he/vat_software-houses-180724-en.pdf",
+      "raw_snippet": "You don't have permission",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "references/shaam-api-reference.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "PDF text extracted and read 2026-12-23."
+    },
+    {
+      "claim_id": "approval-2024-automatic",
+      "claim": "ITA FAQ question 2: in 2024 every allocation request was approved automatically; since 2025 the Tax Authority may refuse.",
+      "source_url": "https://www.gov.il/he/pages/faq_israel_invoice",
+      "raw_snippet": "בשנת 2024 כל בקשה להקצאה נענתה אוטומטית בחיוב",
+      "fetched_at": "2026-12-23T00:40:00Z",
+      "appears_in": [
+        "references/compliance-timeline.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23",
+      "verification_note": "FAQ page rendered in a browser on 2026-12-23 with the URL asserted; the quoted text was read from the live DOM."
+    },
+    {
+      "claim_id": "directive-2025-no-show",
+      "claim": "ITA execution directive VAT 01/2025 of 7 December 2025: for an applicant who did not attend the hearing, the 30 days for an objection run from the date set for the hearing; no number is given for a zero-rated or wholly exempt invoice; the conditions are the amount before VAT and a VAT component.",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-071225-1/he/vat_inst-071225-1.pdf",
+      "raw_snippet": "לא נדרש מספר הקצאה ועל כן לא יינתן מספר כאמור",
+      "fetched_at": "2026-12-23T01:10:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compliance-timeline.md",
+        "scripts/validate_invoice.py"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23",
+      "verification_note": "PDF text extracted and read 2026-12-23."
     }
   ]
 }

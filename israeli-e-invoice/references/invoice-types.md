@@ -11,7 +11,7 @@ These are the official "Israel Invoice" document type codes from Table 2.5 of th
 | 310 | hashbonit mas tkufatit | Periodic Tax Invoice | Yes (18%) | Required above threshold |
 | 320 | hashbonit mas / kabala | Tax Invoice / Receipt | Yes (18%) | Required above threshold |
 | 330 | hashbonit mas zikui | Credit Invoice | Yes (reversal) | Not required |
-| 332 | heshbon iska / proforma | Proforma Invoice | No (not a tax document) | Required (cash-basis special, see spec article 3.5) |
+| 332 | heshbon iska / proforma | Proforma Invoice | No (not a tax document) | Cash-basis approval before payment (spec section 2.4) |
 
 ## v2 Additions (7/2024)
 
@@ -44,7 +44,7 @@ There is no code 400 and no "self-billing" code in this taxonomy. A plain paymen
 - All fields from the original invoice
 - Reference to the original invoice number (mandatory linkage)
 - Reason for credit
-- Credit amount with VAT reversal
+- Credit amount with VAT reversal, at the rate of the original charge (17% for a charge billed at 17%)
 - No allocation number required
 
 ### Type 300 (Transaction Invoice)
@@ -53,4 +53,4 @@ There is no code 400 and no "self-billing" code in this taxonomy. A plain paymen
 
 ### Type 332 (Proforma)
 - Not a legal tax document; used for quotes and pre-billing
-- Interacts with allocation only under the cash-basis special case (spec article 3.5)
+- Interacts with allocation only when a cash-basis dealer requests approval before payment (spec section 2.4; Table 2.5 calls it Article 3.5). See the cash-basis paragraph in SKILL.md

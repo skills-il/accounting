@@ -52,6 +52,25 @@
         "Round 3 fixes: VAT-overstated check when only total and vat are given (a wrong VAT had lowered the derived net below the threshold); net rounded to 0.01; dead vat_threshold column and function removed; two FAQ evidence claims reworded as 'recorded, not used by the skill'; unevidenced invoices_israel Reference Links row removed. Deferred: taxable_amount range check skipped when net_amount is absent; an unparseable date still adds an allocation error (pre-existing).",
         "Judge round 4 fix: removed the false 'FAQ unreachable/unverified on 2026-09-15' wording in 5 places (checklist M6, two evidence claims, compliance-timeline, Step 4 EN/HE) and the changelog; replaced 'and nothing else' in compliance-timeline; abs() guard on the overstated-VAT comparison for negative amounts on allocation types."
       ]
+    },
+    {
+      "version": "2.4.0",
+      "date": "2026-12-23",
+      "lessons": [
+        "Resolved: the duty starts with invoices dated 5 May 2024, not 4 May (ITA FAQ 50: 'up to and including 4/5/24' is accepted without a number). Skill, timeline and validator were a day early.",
+        "Resolved: invoice lookup is v2 on ita-api in production too (addendum 6.2026); the skill still gave v1 on openapi and called the host split 'real'. Check the software-house documents page for new addenda every cycle, not only the main spec.",
+        "Resolved CARRY: request window. 30 days ahead and one year back (ITA FAQ 10 and 41; API errors 434 and 435). The 2.1.0 cycle removed the figures as unconfirmed; the FAQ states them.",
+        "Resolved: dealers' union rule from 1.7.2026 with a transition to 1.7.2027 (ITA notice 29.6.2026) was missing.",
+        "Resolved: sample API request lacked user_id/user_name (mandatory, error 446).",
+        "Resolved (script, by running it): 16 wrong results or crashes out of 60+ cases; --help did not work although SKILL.md advertised it. The threshold boundary itself was correct.",
+        "Resolved (2.3.0 deferred): taxable_amount without net_amount, and an unparseable date adding an allocation error.",
+        "Verified, no change: an allocation number is field type A30 in the lookup request and every example in the spec has 26 digits, but no document states 26 as a rule. The short form is the 9 right-most digits.",
+        "CARRY: threshold and VAT rate for 2027. The statute still says 5,000 and no change was found by 2026-12-23; a 'first shekel' proposal is press only. The union transition ends 1.7.2027.",
+        "CARRY: rate limits, batch cap, behaviour after a timeout and which date governs a transaction straddling a step remain unpublished.",
+        "Resolved (Expert and arithmetic review): the validator rejected a correct 17% credit invoice for a 2024 charge and passed the wrong 18% one. The rate now follows the original charge (vat_rate_date).",
+        "Resolved (Judge): a private GitHub project was labelled the official demo, onboarding was described wrongly, and HTTP 400 was claimed for the batch service.",
+        "CARRY: proof of delivery before output VAT is reduced by a credit note, PCN874 matching errors, sections 40A and 43A, and line-item rules are not covered."
+      ]
     }
   ]
 }
